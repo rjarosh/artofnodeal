@@ -247,5 +247,7 @@ const events = [
   { date: "2026-11-19", source: "Fox News interview in China", quote: "Well, you know, we don't need any help...And they wanna make a deal. So I don't need help." },
   { date: "2026-11-20", source: "White House reception", quote: "They want to make a deal, but they don't want to make a deal that's acceptable to me. We want to make a real deal, not a fake deal." },
   { date: "2026-11-20", source: "White House reception", quote: "We're knocking the hell out of them in Iran, and we're being nice...We're being patient. We're being very patient." },
+  { date: "2026-11-26", source: "Thanksgiving servicemembers call", quote: "I'll tell you what, I'm working on a little project. It's called Iran." },
+  { date: "2026-11-26", source: "Thanksgiving servicemembers call", quote: "I think [Russia and China] wanna see the Iran - both of them wanna see the Iran deal and, and I think they're helping me in that regard." },
 
 ];
