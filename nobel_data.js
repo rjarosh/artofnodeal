@@ -1,5 +1,71 @@
 export const rawData = [
   {
+    "date":"2026-12-01",
+    "type":"Remarks",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":18.0,
+    "mentions":2.0,
+    "text":"And I said, come on, let's get a little closer, a little closer. And the chairs kept getting closer. And after about an hour they were hugging each other, and now they're friends and now they have peace. Did I get the Nobel Prize? No. Thousands and thousands of people were killed, and many were going to be killed.",
+    "title":"Remarks: Donald Trump Holds a Bilateral Meeting with Ilham Aliyev of Azerbaijan - December 1, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-bilat-ilham-aliyev-azerbaijan-december-1-2026\/#26"
+  },
+  {
+    "date":"2026-12-01",
+    "type":"Remarks",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":15.0,
+    "mentions":2.0,
+    "text":"And remember this. The Nobel Prize went to a woman that nobody's ever heard of before. Thank you very much, everybody. Thank you. We'll see you inside. It's true. Nobody ever heard of her. They'll say who is she? ",
+    "title":"Remarks: Donald Trump Holds a Bilateral Meeting with Ilham Aliyev of Azerbaijan - December 1, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-bilat-ilham-aliyev-azerbaijan-december-1-2026\/#185"
+  },
+  {
+    "date":"2026-11-20",
+    "type":"Press Conference",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":21.0,
+    "mentions":2.0,
+    "text":"No Nobel Prize, but that's OK. I saved a lot of lives. I did eight of those. It was reported in one of the papers, \"He didn't do eight, he didn't stop eight. He stopped six, not eight.\" Oh, OK. I actually stopped eight. We also reached a framework trade deal and I had no help from the United Nations, by the way, not even a phone call.",
+    "title":"Press Conference: Donald Trump Holds a Post-Summit Event With Reporters - November 20, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-post-summit-asia-trip-november-20-2026\/#57"
+  },
+  {
+    "date":"2026-11-20",
+    "type":"Press Conference",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":17.0,
+    "mentions":2.0,
+    "text":"Did I get the Nobel Prize? No, but he said, \"We wrote a letter to the Nobel Committee saying that without you, we'd be in a vicious war right now.\" The war was started. And also, Prime Minister Hun Manet, who is from Cambodia, came over to me, \"Thank you, sir, for stopping the war. We'd be in a war right now if it weren't for you.\"",
+    "title":"Press Conference: Donald Trump Holds a Post-Summit Event With Reporters - November 20, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-post-summit-asia-trip-november-20-2026\/#56"
+  },
+  {
+    "date":"2026-10-27",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Corpus Christi, TX",
+    "duration":39.0,
+    "mentions":2.0,
+    "text":"So I didn't get the Nobel Prize, but I saved 30 million lives, so that's much better. And we just announced two massive natural gas power plants of $14 billion and of $22 billion right nearby. And less than two years ago, our country was a dead country. We had a dead country with a president that didn't have any clue what the hell he was doing, and a cabinet that was radical left, just like Tali-freako is. Now we're the hottest country anywhere in the world, not even a contest.",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Corpus Christi, Texas - October 27, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-corpus-christi-texas-october-27-2026\/#119"
+  },
+  {
+    "date":"2026-10-27",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Corpus Christi, TX",
+    "duration":24.0,
+    "mentions":2.0,
+    "text":"I ended wars because -- I ended eight wars, even though I didn't get the Nobel Prize. It was given instead to a woman that nobody ever heard of. Ladies and gentlemen, the winner of the Nobel Prize is, and they say, who the hell is that? I ended eight wars, but five of them were ended by the use of trade, like India and Pakistan.",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Corpus Christi, Texas - October 27, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-corpus-christi-texas-october-27-2026\/#116"
+  },
+  {
     "date":"2026-10-25",
     "type":"Press Gaggle",
     "media":"Video",
@@ -15,22 +81,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Port Huron, MI",
-    "duration":26.0,
+    "duration":39.0,
     "mentions":5.0,
-    "text":"She said, \"I can't believe I got it. This should go to President Trump.\" And she gave me her Nobel Peace Prize. That was so nice. It was very nice. I won't forget that. It was very nice. And, and look, I'm not saying that she was right, but I'm not saying. I settled eight wars. No other president settled a war.",
+    "text":"You know, I feel much better about saving all those lives. How about India and Pakistan? I stopped them from fighting. They shot down 11 planes. They're both nuclear countries. The prime minister of Pakistan said, \"President Trump has saved at least 30 million lives.\" So I said, \"First lady, first lady, it'll be a great honor to get the Nobel Peace Prize next week when they announce it.\" And then I sort of forgot about it because I am busy.",
     "title":"Speech: Donald Trump Holds a Midterm Political Rally in Michigan - October 25, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026\/#103"
-  },
-  {
-    "date":"2026-10-25",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Port Huron, MI",
-    "duration":27.0,
-    "mentions":5.0,
-    "text":"You know, Obama got the Nobel Prize about two weeks after he got into office, and he had no idea why he got it. And he, and you know what? He still has no idea. I settled eight wars and two more coming, and they were wars. I will tell you, Putin called me on one, Azerbaijan. That war was raging for 34 years.",
-    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Michigan - October 25, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026\/#104"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026\/#106"
   },
   {
     "date":"2026-10-25",
@@ -48,11 +103,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Port Huron, MI",
-    "duration":39.0,
+    "duration":27.0,
     "mentions":5.0,
-    "text":"You know, I feel much better about saving all those lives. How about India and Pakistan? I stopped them from fighting. They shot down 11 planes. They're both nuclear countries. The prime minister of Pakistan said, \"President Trump has saved at least 30 million lives.\" So I said, \"First lady, first lady, it'll be a great honor to get the Nobel Peace Prize next week when they announce it.\" And then I sort of forgot about it because I am busy.",
+    "text":"You know, Obama got the Nobel Prize about two weeks after he got into office, and he had no idea why he got it. And he, and you know what? He still has no idea. I settled eight wars and two more coming, and they were wars. I will tell you, Putin called me on one, Azerbaijan. That war was raging for 34 years.",
     "title":"Speech: Donald Trump Holds a Midterm Political Rally in Michigan - October 25, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026\/#106"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026\/#104"
+  },
+  {
+    "date":"2026-10-25",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Port Huron, MI",
+    "duration":26.0,
+    "mentions":5.0,
+    "text":"She said, \"I can't believe I got it. This should go to President Trump.\" And she gave me her Nobel Peace Prize. That was so nice. It was very nice. I won't forget that. It was very nice. And, and look, I'm not saying that she was right, but I'm not saying. I settled eight wars. No other president settled a war.",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Michigan - October 25, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026\/#103"
   },
   {
     "date":"2026-10-25",
@@ -92,17 +158,6 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Pendleton, SC",
-    "duration":25.0,
-    "mentions":5.0,
-    "text":"And she gave it to me, high quality. High quality. So everyone said, don't worry, you'll get it this year. Well, that didn't happen. It's crazy. They've lost such respect. They've lost such respect. Not that I want -- it's just ridiculous. I settled, like, eight wars. How the hell do you not get the Nobel Prize?",
-    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Pendleton, South Carolina - October 21, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-pendleton-south-carolina-october-21-2026\/#149"
-  },
-  {
-    "date":"2026-10-21",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Pendleton, SC",
     "duration":28.0,
     "mentions":5.0,
     "text":"No, but you know, when I talk like about the Nobel or the Pulitzer Prize and, you know, these are very important things, and they do everything. They're not actually -- they're the opposite of politically correct and they lose all -- all respect of everybody. I have no respect for them at all, not because I didn't get it, but because who the hell else -- you know, Time Magazine made me person of the year.",
@@ -114,11 +169,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Pendleton, SC",
-    "duration":22.0,
+    "duration":25.0,
     "mentions":5.0,
-    "text":"The people that got it shouldn't have gotten it. You know, they got the -- they got a Pulitzer Prize for their accurate and wonderful writing on the subject of Russia, Russia, Russia. They all had it wrong. They had it wrong. But the Nobel Peace Prize, everybody said, well, you'll get it. They said, I'll get it last year.",
+    "text":"And she gave it to me, high quality. High quality. So everyone said, don't worry, you'll get it this year. Well, that didn't happen. It's crazy. They've lost such respect. They've lost such respect. Not that I want -- it's just ridiculous. I settled, like, eight wars. How the hell do you not get the Nobel Prize?",
     "title":"Speech: Donald Trump Holds a Midterm Political Rally in Pendleton, South Carolina - October 21, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-pendleton-south-carolina-october-21-2026\/#147"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-pendleton-south-carolina-october-21-2026\/#149"
   },
   {
     "date":"2026-10-21",
@@ -130,6 +185,17 @@ export const rawData = [
     "text":"The person who got it, a very high quality woman, you know who that is, and she said, no, no, I don't deserve the Nobel Prize. There's only one person in the world that deserves it. In fact, she said, he deserves it more than any human being that's gotten it, because I settled all these wars. Nobody settled them.",
     "title":"Speech: Donald Trump Holds a Midterm Political Rally in Pendleton, South Carolina - October 21, 2026",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-pendleton-south-carolina-october-21-2026\/#148"
+  },
+  {
+    "date":"2026-10-21",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Pendleton, SC",
+    "duration":22.0,
+    "mentions":5.0,
+    "text":"The people that got it shouldn't have gotten it. You know, they got the -- they got a Pulitzer Prize for their accurate and wonderful writing on the subject of Russia, Russia, Russia. They all had it wrong. They had it wrong. But the Nobel Peace Prize, everybody said, well, you'll get it. They said, I'll get it last year.",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Pendleton, South Carolina - October 21, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-pendleton-south-carolina-october-21-2026\/#147"
   },
   {
     "date":"2026-10-21",
@@ -155,14 +221,14 @@ export const rawData = [
   },
   {
     "date":"2026-10-09",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Syracuse, NY",
-    "duration":37.0,
-    "mentions":7.0,
-    "text":"I've paid nothing. And on top of it all, I have created a soon to be very prosperous Arctic and I also, by the way, got Greenland. I hope you're happy about that. Remember they all said, oh, he's never going to get it. No way. And for the right price, you know what we paid, right? Zero. Despite all of this and all of these unbelievable accomplishments, the Nobel Prize was given out today to a liberal person who works at the United Nations who nobody has ever heard of. [Audience boos] I've never heard of the person.",
-    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#120"
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"RT @Schoenlaw Today the Nobel Committee shamed itself beyond repair and demeaned the once great Nobel Peace Prize by giving it to the UN\u2019s Navi Pillay. Pillay is an unabashed hater of America and Israel. In her position she celebrated terrorists and rewarded Hamas. She conducted a phony \u201cinvestigation\u201d claiming to find that Israel committed genocide and urging prosecution. She has no credibility in any normal sphere and has never done a thing to foster peace. Just the opposite. But what could be expected from a committee that previously gave the once coveted peace prize to Yasser Arafat?  President Trump gave us the Abraham Accords, which the world said would be impossible and is now expanding them! He brought home the hostages when all seemed hopeless! He is making best efforts to end the Russia\/Ukraine war, to stop Iran, the number one sponsor of international terrorism, and he is trying to rebuild Gaza despite the terrorists\u2019 best efforts to control it. The list goes on and on. These are the kinds of things the Nobel Peace Prize was intended to recognize and reward!!! @realDonaldTrump",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.rollcall.com\/realdonaldtrump-truthsocial\/117411172629254329.jpg"
   },
   {
     "date":"2026-10-09",
@@ -174,6 +240,61 @@ export const rawData = [
     "text":"This is the woman who received the Nobel Peace Prize over the Great United States of America, whose Representative, ME, settled eight Wars, and many other things. I know nothing about this woman, and neither does anyone else! In fact, to the best of my knowledge, no one ever heard of her other than the fact that she, very obviously, hates Israel. I don\u2019t know what the woman has done. I settled 8 Wars, with letters being sent from every President and Prime Minister from the countries that I helped to the Norwegian Nobel Committee, and I\u2019m about to settle, or win, two more, Iran and, Russia\/Ukraine. They\u2019re both happening at breakneck speed but, forget them, it\u2019s the 8 that I\u2019ve already settled, any one of which, in particular, Pakistan and India, would be far more than necessary to win the Nobel Prize. In actuality, I should have won 8 Nobel Peace Prizes, not just 1. The 8 Wars are: \u00a0 Cambodia and Thailand Kosovo and Serbia The Democratic Republic of the Congo and Rwanda Pakistan and India Israel and Iran Egypt and Ethiopia Armenia and Azerbaijan Israel and Hamas \u00a0 Additionally, I stopped Iran from having a Nuclear Weapon, and blowing up the entire Middle East and, ultimately, far beyond! I saved more lives than anyone in History and, as Maria Corina Machado, a truly fine person, stated to the Media when she gave me her Nobel Prize of last year, \u201cDonald Trump settled many Wars, and deserves the Nobel Peace Prize more than any person that has ever received it.\u201d Based on my record of PEACE, a record like no one else has ever achieved, I agree! I got back all of the hostages in Israel, including the final 28, both living and dead, and worked with Hamas to do it \u2014 Nobody believed this was possible! I removed the World\u2019s Evil Dictator, Nicolas Maduro, from Venezuela, and am in the process of making Venezuela a rich Democracy. Likewise, with Iran, I stopped them from destroying Israel, the Middle East, and Europe. I am also preventing, on a constant basis, a War between South Korea and North Korea, and Japan and North Korea. Add China and Taiwan, and numerous other hot spots, which have not been involved in Wars, only because of President Donald J. Trump, and the United States of America. I am responsible for having NATO countries increase spending from 2% to 5% of GDP, creating a stronger alliance and defense, another thing that everybody said was impossible to do. I have negotiated the release, and secured the return, of more than 900 political prisoners from multiple countries in Eastern Europe. Additionally, I have brought 196 hostages HOME from captivity, from all over the World, and did it without having paid a ransom, unlike Biden and Obama who would pay Billions of Dollars. On top of it all, I have created a soon to be very prosperous Arctic. Despite all of this, the Nobel Prize was given today to a liberal person who works at the United Nations, who nobody has ever heard of. In all of the Wars that I have settled, I never spoke to the United Nations\u2014they were of no help. The United States of America, represented by me, as your President, should have received the Nobel Peace Prize, but didn\u2019t. This is an indelible stain on Norway, one that will never be forgotten. The Nobel \u201cPeace\u201d Prize has been forever discredited by a handful of Radical Ideologues who are Anti-Democracy, and Enemies of Civilization! President DONALD J. TRUMP",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.rollcall.com\/realdonaldtrump-truthsocial\/117414533410378018.jpg"
+  },
+  {
+    "date":"2026-10-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"RT @Schoenlaw Today the Nobel Committee shamed itself beyond repair and demeaned the once great Nobel Peace Prize by giving it to the UN\u2019s Navi Pillay. Pillay is an unabashed hater of America and Israel. In her position she celebrated terrorists and rewarded Hamas. She conducted a phony \u201cinvestigation\u201d claiming to find that Israel committed genocide and urging prosecution. She has no credibility in any normal sphere and has never done a thing to foster peace. Just the opposite. But what could be expected from a committee that previously gave the once coveted peace prize to Yasser Arafat?  President Trump gave us the Abraham Accords, which the world said would be impossible and is now expanding them! He brought home the hostages when all seemed hopeless! He is making best efforts to end the Russia\/Ukraine war, to stop Iran, the number one sponsor of international terrorism, and he is trying to rebuild Gaza despite the terrorists\u2019 best efforts to control it. The list goes on and on. These are the kinds of things the Nobel Peace Prize was intended to recognize and reward!!! @realDonaldTrump",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.rollcall.com\/realdonaldtrump-truthsocial\/117411172629254329.jpg"
+  },
+  {
+    "date":"2026-10-09",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Syracuse, NY",
+    "duration":24.0,
+    "mentions":7.0,
+    "text":"Think of it. Any one of these eight wars, you get the Nobel Prize. I did eight. No president has ever done any. I settled eight wars. Kosovo and Serbia. The Democratic Republic of the Congo and Rwanda, that war was going on for many years, millions of people were killed. I got it settled. Pakistan and India.",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#108"
+  },
+  {
+    "date":"2026-10-09",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Syracuse, NY",
+    "duration":46.0,
+    "mentions":7.0,
+    "text":"How about this? So you see that? Today they gave out the Nobel Peace Prize to a person. I'd never heard of the person. Nobody did. It's a mystery person. How about this, though? I settled eight wars with letters being sent from every president and prime minister, from all of those countries that I helped to stop they sent him to the Norwegian Nobel Committee, Norway and I'm about to settle or win two more Iran and Russia and Ukraine we're going to get them out.",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#105"
+  },
+  {
+    "date":"2026-10-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"This is the woman who received the Nobel Peace Prize over the Great United States of America, whose Representative, ME, settled eight Wars, and many other things. I know nothing about this woman, and neither does anyone else! In fact, to the best of my knowledge, no one ever heard of her other than the fact that she, very obviously, hates Israel. I don\u2019t know what the woman has done. I settled 8 Wars, with letters being sent from every President and Prime Minister from the countries that I helped to the Norwegian Nobel Committee, and I\u2019m about to settle, or win, two more, Iran and, Russia\/Ukraine. They\u2019re both happening at breakneck speed but, forget them, it\u2019s the 8 that I\u2019ve already settled, any one of which, in particular, Pakistan and India, would be far more than necessary to win the Nobel Prize. In actuality, I should have won 8 Nobel Peace Prizes, not just 1. The 8 Wars are: \u00a0 Cambodia and Thailand Kosovo and Serbia The Democratic Republic of the Congo and Rwanda Pakistan and India Israel and Iran Egypt and Ethiopia Armenia and Azerbaijan Israel and Hamas \u00a0 Additionally, I stopped Iran from having a Nuclear Weapon, and blowing up the entire Middle East and, ultimately, far beyond! I saved more lives than anyone in History and, as Maria Corina Machado, a truly fine person, stated to the Media when she gave me her Nobel Prize of last year, \u201cDonald Trump settled many Wars, and deserves the Nobel Peace Prize more than any person that has ever received it.\u201d Based on my record of PEACE, a record like no one else has ever achieved, I agree! I got back all of the hostages in Israel, including the final 28, both living and dead, and worked with Hamas to do it \u2014 Nobody believed this was possible! I removed the World\u2019s Evil Dictator, Nicolas Maduro, from Venezuela, and am in the process of making Venezuela a rich Democracy. Likewise, with Iran, I stopped them from destroying Israel, the Middle East, and Europe. I am also preventing, on a constant basis, a War between South Korea and North Korea, and Japan and North Korea. Add China and Taiwan, and numerous other hot spots, which have not been involved in Wars, only because of President Donald J. Trump, and the United States of America. I am responsible for having NATO countries increase spending from 2% to 5% of GDP, creating a stronger alliance and defense, another thing that everybody said was impossible to do. I have negotiated the release, and secured the return, of more than 900 political prisoners from multiple countries in Eastern Europe. Additionally, I have brought 196 hostages HOME from captivity, from all over the World, and did it without having paid a ransom, unlike Biden and Obama who would pay Billions of Dollars. On top of it all, I have created a soon to be very prosperous Arctic. Despite all of this, the Nobel Prize was given today to a liberal person who works at the United Nations, who nobody has ever heard of. In all of the Wars that I have settled, I never spoke to the United Nations\u2014they were of no help. The United States of America, represented by me, as your President, should have received the Nobel Peace Prize, but didn\u2019t. This is an indelible stain on Norway, one that will never be forgotten. The Nobel \u201cPeace\u201d Prize has been forever discredited by a handful of Radical Ideologues who are Anti-Democracy, and Enemies of Civilization! President DONALD J. TRUMP",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.rollcall.com\/realdonaldtrump-truthsocial\/117414533410378018.jpg"
+  },
+  {
+    "date":"2026-10-09",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Syracuse, NY",
+    "duration":20.0,
+    "mentions":7.0,
+    "text":"But additionally, I stopped Iran from having a nuclear weapon and blowing up the entire Middle East. And ultimately far beyond the Middle East, including Europe, perhaps us and I saved more lives than anyone in history and as Maria Corina Machado, a very fine woman, she got the Nobel Prize last year, do you remember?",
+    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#112"
   },
   {
     "date":"2026-10-09",
@@ -199,17 +320,6 @@ export const rawData = [
   },
   {
     "date":"2026-10-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
-    "text":"RT @Schoenlaw Today the Nobel Committee shamed itself beyond repair and demeaned the once great Nobel Peace Prize by giving it to the UN\u2019s Navi Pillay. Pillay is an unabashed hater of America and Israel. In her position she celebrated terrorists and rewarded Hamas. She conducted a phony \u201cinvestigation\u201d claiming to find that Israel committed genocide and urging prosecution. She has no credibility in any normal sphere and has never done a thing to foster peace. Just the opposite. But what could be expected from a committee that previously gave the once coveted peace prize to Yasser Arafat?  President Trump gave us the Abraham Accords, which the world said would be impossible and is now expanding them! He brought home the hostages when all seemed hopeless! He is making best efforts to end the Russia\/Ukraine war, to stop Iran, the number one sponsor of international terrorism, and he is trying to rebuild Gaza despite the terrorists\u2019 best efforts to control it. The list goes on and on. These are the kinds of things the Nobel Peace Prize was intended to recognize and reward!!! @realDonaldTrump",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.rollcall.com\/realdonaldtrump-truthsocial\/117411172629254329.jpg"
-  },
-  {
-    "date":"2026-10-09",
     "type":"Speech",
     "media":"Video",
     "place":"Syracuse, NY",
@@ -224,44 +334,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Syracuse, NY",
-    "duration":20.0,
+    "duration":37.0,
     "mentions":7.0,
-    "text":"But additionally, I stopped Iran from having a nuclear weapon and blowing up the entire Middle East. And ultimately far beyond the Middle East, including Europe, perhaps us and I saved more lives than anyone in history and as Maria Corina Machado, a very fine woman, she got the Nobel Prize last year, do you remember?",
+    "text":"I've paid nothing. And on top of it all, I have created a soon to be very prosperous Arctic and I also, by the way, got Greenland. I hope you're happy about that. Remember they all said, oh, he's never going to get it. No way. And for the right price, you know what we paid, right? Zero. Despite all of this and all of these unbelievable accomplishments, the Nobel Prize was given out today to a liberal person who works at the United Nations who nobody has ever heard of. [Audience boos] I've never heard of the person.",
     "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#112"
-  },
-  {
-    "date":"2026-10-09",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Syracuse, NY",
-    "duration":24.0,
-    "mentions":7.0,
-    "text":"Think of it. Any one of these eight wars, you get the Nobel Prize. I did eight. No president has ever done any. I settled eight wars. Kosovo and Serbia. The Democratic Republic of the Congo and Rwanda, that war was going on for many years, millions of people were killed. I got it settled. Pakistan and India.",
-    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#108"
-  },
-  {
-    "date":"2026-10-09",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Syracuse, NY",
-    "duration":46.0,
-    "mentions":7.0,
-    "text":"How about this? So you see that? Today they gave out the Nobel Peace Prize to a person. I'd never heard of the person. Nobody did. It's a mystery person. How about this, though? I settled eight wars with letters being sent from every president and prime minister, from all of those countries that I helped to stop they sent him to the Norwegian Nobel Committee, Norway and I'm about to settle or win two more Iran and Russia and Ukraine we're going to get them out.",
-    "title":"Speech: Donald Trump Holds a Midterm Political Rally in Syracuse, New York - October 9, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#105"
-  },
-  {
-    "date":"2026-10-07",
-    "type":"Remarks",
-    "media":"Video",
-    "place":"Washington, DC",
-    "duration":30.0,
-    "mentions":3.0,
-    "text":"And I think it would be a great discredit to them. And I'm not saying that out of scorn; I'm saying that when you settle eight wars and nobody's ever -- I'll bet you, if you look at the Nobel Prize, look, Obama got it and he didn't do anything, he still doesn't know what he got it for. He got it when he got elected right at the beginning, and he had no idea why he got it. Well, in my case, I said I didn't know that they were doing it, but you're right, it is about that time.",
-    "title":"Remarks: Donald Trump Announces Auto Enrollment of Children in Trump Accounts - October 7, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-auto-enrollment-trump-accounts-october-7-2026\/#138"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-midterm-political-rally-syracuse-new-york-october-9-2026\/#120"
   },
   {
     "date":"2026-10-07",
@@ -273,6 +350,17 @@ export const rawData = [
     "text":"I'm not bragging; I'm just telling you the facts. No president probably has settled any wars. I settled eight wars and big ones, big ones, saved millions and millions of lives. And when Maria gave me that Nobel Prize, she said not only should he get it for this year, but there's never been anybody in the history of the Nobel Prize that deserves it more.",
     "title":"Remarks: Donald Trump Announces Auto Enrollment of Children in Trump Accounts - October 7, 2026",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-auto-enrollment-trump-accounts-october-7-2026\/#136"
+  },
+  {
+    "date":"2026-10-07",
+    "type":"Remarks",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":30.0,
+    "mentions":3.0,
+    "text":"And I think it would be a great discredit to them. And I'm not saying that out of scorn; I'm saying that when you settle eight wars and nobody's ever -- I'll bet you, if you look at the Nobel Prize, look, Obama got it and he didn't do anything, he still doesn't know what he got it for. He got it when he got elected right at the beginning, and he had no idea why he got it. Well, in my case, I said I didn't know that they were doing it, but you're right, it is about that time.",
+    "title":"Remarks: Donald Trump Announces Auto Enrollment of Children in Trump Accounts - October 7, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-auto-enrollment-trump-accounts-october-7-2026\/#138"
   },
   {
     "date":"2026-10-07",
@@ -312,22 +400,22 @@ export const rawData = [
     "type":"Press Gaggle",
     "media":"Video",
     "place":"Mildenhall, United Kingdom",
-    "duration":16.0,
+    "duration":29.0,
     "mentions":3.0,
-    "text":"I did not tell any, not to go back. I think she's a good person. She gave me the Nobel Prize, right? So how can I dislike her? She gave me the, she won the Nobel Prize. She said, \"The only one that should win it is Trump.\" I didn't know her at all. She said, \"Trump settled eight wars,\" which is true. They were talking about it today.",
+    "text":"Azerbaijan. I mean, think of the wars I settled. Eight. Wars that were going on for 30, even if you look in the Congo, the Congo versus Rwanda. I settled it, after 14 years and about 15 million people had their heads chopped up. I settled that one. I settled eight wars. And when she won the Nobel Prize for Peace, she said, \"I can't believe I won it. The only one that should win it is Trump.\" Actually, they probably will do the wrong thing.",
     "title":"Press Gaggle: Donald Trump Speaks to Reporters On Board Air Force One - July 8, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-air-force-one-july-8-2026\/#93"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-air-force-one-july-8-2026\/#94"
   },
   {
     "date":"2026-07-08",
     "type":"Press Gaggle",
     "media":"Video",
     "place":"Mildenhall, United Kingdom",
-    "duration":29.0,
+    "duration":16.0,
     "mentions":3.0,
-    "text":"Azerbaijan. I mean, think of the wars I settled. Eight. Wars that were going on for 30, even if you look in the Congo, the Congo versus Rwanda. I settled it, after 14 years and about 15 million people had their heads chopped up. I settled that one. I settled eight wars. And when she won the Nobel Prize for Peace, she said, \"I can't believe I won it. The only one that should win it is Trump.\" Actually, they probably will do the wrong thing.",
+    "text":"I did not tell any, not to go back. I think she's a good person. She gave me the Nobel Prize, right? So how can I dislike her? She gave me the, she won the Nobel Prize. She said, \"The only one that should win it is Trump.\" I didn't know her at all. She said, \"Trump settled eight wars,\" which is true. They were talking about it today.",
     "title":"Press Gaggle: Donald Trump Speaks to Reporters On Board Air Force One - July 8, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-air-force-one-july-8-2026\/#94"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-air-force-one-july-8-2026\/#93"
   },
   {
     "date":"2026-07-08",
@@ -364,14 +452,14 @@ export const rawData = [
   },
   {
     "date":"2026-05-05",
-    "type":"Remarks",
+    "type":"Interview",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":18.0,
-    "mentions":2.0,
-    "text":"And then, you ever have this -- and then I said -- I called all my people and I said, we just set every record in the book, the economy is going great. I ended eight wars. Nobody else ended ever ended a war. And the person that won the Nobel Prize, Maria, she's a good person, she said, I don't deserve this.",
-    "title":"Remarks: Donald Trump Signs a Presidential Fitness Proclamation - May 5, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-proclamation-presidential-fitness-signing-event-may-5-2026\/#63"
+    "duration":21.0,
+    "mentions":1.0,
+    "text":"And then we had a great first year as president. I think we had a great first year. I think it's one of the best. I ended, think of it, I ended eight wars and to a point where the woman, a very good woman too, Maria, uh, she received the Nobel Peace Prize and she said, \"I received it. The only one that should get it is Donald Trump.\" I didn't know her.",
+    "title":"Interview: Sharyl Attkisson Interviews Donald Trump for the Syndicated 'Full Measure' - May 5, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-sharyl-attkisson-full-measure-sinclair-may-5-2026\/#118"
   },
   {
     "date":"2026-05-05",
@@ -386,14 +474,14 @@ export const rawData = [
   },
   {
     "date":"2026-05-05",
-    "type":"Interview",
+    "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":21.0,
-    "mentions":1.0,
-    "text":"And then we had a great first year as president. I think we had a great first year. I think it's one of the best. I ended, think of it, I ended eight wars and to a point where the woman, a very good woman too, Maria, uh, she received the Nobel Peace Prize and she said, \"I received it. The only one that should get it is Donald Trump.\" I didn't know her.",
-    "title":"Interview: Sharyl Attkisson Interviews Donald Trump for the Syndicated 'Full Measure' - May 5, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-sharyl-attkisson-full-measure-sinclair-may-5-2026\/#118"
+    "duration":18.0,
+    "mentions":2.0,
+    "text":"And then, you ever have this -- and then I said -- I called all my people and I said, we just set every record in the book, the economy is going great. I ended eight wars. Nobody else ended ever ended a war. And the person that won the Nobel Prize, Maria, she's a good person, she said, I don't deserve this.",
+    "title":"Remarks: Donald Trump Signs a Presidential Fitness Proclamation - May 5, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-proclamation-presidential-fitness-signing-event-may-5-2026\/#63"
   },
   {
     "date":"2026-05-01",
@@ -444,22 +532,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Miami Beach, FL",
-    "duration":29.0,
+    "duration":14.0,
     "mentions":2.0,
-    "text":"That's how I stopped him. I used tariffs to stop -- you ever hear of anything like that? There was too much for them to bear but they were going to be in a war. And the prime minister, actually a great guy. The Prime Minister of Pakistan said President Trump saved 30 to 50 million people, two nuclear countries, would have happened and I figured, uh -- I mean, if I don't get the Nobel Prize for peace, nobody will ever get it. I didn't get it. I'm not surprised.",
+    "text":"And you're coming up with some pretty impressive studies and answers. A really good friend of mine, the president of FIFA, Gianni Infantino and Gianni is great. You know, when I didn't get the Nobel Peace Prize -- you got to understand, I don't care. [Laughter] Norway has lost so credible. I stopped eight wars.",
     "title":"Speech: Donald Trump Addresses the Saudi Future Investment Conference in Florida - March 27, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-saudi-investment-conference-florida-march-27-2026\/#98"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-saudi-investment-conference-florida-march-27-2026\/#96"
   },
   {
     "date":"2026-03-27",
     "type":"Speech",
     "media":"Video",
     "place":"Miami Beach, FL",
-    "duration":14.0,
+    "duration":29.0,
     "mentions":2.0,
-    "text":"And you're coming up with some pretty impressive studies and answers. A really good friend of mine, the president of FIFA, Gianni Infantino and Gianni is great. You know, when I didn't get the Nobel Peace Prize -- you got to understand, I don't care. [Laughter] Norway has lost so credible. I stopped eight wars.",
+    "text":"That's how I stopped him. I used tariffs to stop -- you ever hear of anything like that? There was too much for them to bear but they were going to be in a war. And the prime minister, actually a great guy. The Prime Minister of Pakistan said President Trump saved 30 to 50 million people, two nuclear countries, would have happened and I figured, uh -- I mean, if I don't get the Nobel Prize for peace, nobody will ever get it. I didn't get it. I'm not surprised.",
     "title":"Speech: Donald Trump Addresses the Saudi Future Investment Conference in Florida - March 27, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-saudi-investment-conference-florida-march-27-2026\/#96"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-saudi-investment-conference-florida-march-27-2026\/#98"
   },
   {
     "date":"2026-02-24",
@@ -477,17 +565,6 @@ export const rawData = [
     "type":"Press Conference",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":16.0,
-    "mentions":2.0,
-    "text":"Think of that. Nobody thought it was possible to do it within four years and we did it in one year. They said you'll never be able -- you go back and you read the geniuses, read their statements, all of the Nobel Prize winners in economics, they said no, you couldn't do it in four years. Well, we didn't do it in four years.",
-    "title":"Press Conference: Donald Trump Addresses the Supreme Court Tariff Decision - February 20, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-supreme-court-tariffs-february-20-2026\/#11"
-  },
-  {
-    "date":"2026-02-20",
-    "type":"Press Conference",
-    "media":"Video",
-    "place":"Washington, DC",
     "duration":21.0,
     "mentions":2.0,
     "text":"They're all pouring into the United States. But just like that great patriot said yesterday, sir, what you've done, nobody thought was possible. And Steve Moore, a highly respected economist, came into my office yesterday. He said, you've done something nobody's ever done. 22 Nobel Prize winners in economics said we would right now be in a recession.",
@@ -495,15 +572,15 @@ export const rawData = [
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-supreme-court-tariffs-february-20-2026\/#54"
   },
   {
-    "date":"2026-02-19",
-    "type":"Speech",
+    "date":"2026-02-20",
+    "type":"Press Conference",
     "media":"Video",
-    "place":"Rome, GA",
-    "duration":25.0,
+    "place":"Washington, DC",
+    "duration":16.0,
     "mentions":2.0,
-    "text":"Nobody. 22 Nobel Prize laureates on economics oppose you on your theories on manufacturing and other things on the economy and you were on one side and they were all on the other side. They said we'd be in a recession and you were right, this is the boom like you've never seen before and even crime is way down.",
-    "title":"Speech: Donald Trump Discusses the Economy in Rome, Georgia - February 19, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-economic-development-rome-georgia-february-19-2026\/#75"
+    "text":"Think of that. Nobody thought it was possible to do it within four years and we did it in one year. They said you'll never be able -- you go back and you read the geniuses, read their statements, all of the Nobel Prize winners in economics, they said no, you couldn't do it in four years. Well, we didn't do it in four years.",
+    "title":"Press Conference: Donald Trump Addresses the Supreme Court Tariff Decision - February 20, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-supreme-court-tariffs-february-20-2026\/#11"
   },
   {
     "date":"2026-02-19",
@@ -520,12 +597,12 @@ export const rawData = [
     "date":"2026-02-19",
     "type":"Speech",
     "media":"Video",
-    "place":"Washington, DC",
-    "duration":20.0,
+    "place":"Rome, GA",
+    "duration":25.0,
     "mentions":2.0,
-    "text":"Oh, I thought when I saw this note, I'm excited to announce that Norway -- I thought they were going to say that they're giving me the Nobel Prize. Oh, this is less exciting. Oh, it says I'm excited to announce that Norway -- and I'm saying, oh, great, I'm getting the Nobel Prize finally. Finally, they got it right.",
-    "title":"Speech: Donald Trump Addresses a Board of Peace Meeting in Washington - February 19, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/doanld-trump-speech-board-of-peace-february-19-2026\/#100"
+    "text":"Nobody. 22 Nobel Prize laureates on economics oppose you on your theories on manufacturing and other things on the economy and you were on one side and they were all on the other side. They said we'd be in a recession and you were right, this is the boom like you've never seen before and even crime is way down.",
+    "title":"Speech: Donald Trump Discusses the Economy in Rome, Georgia - February 19, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-economic-development-rome-georgia-february-19-2026\/#75"
   },
   {
     "date":"2026-02-19",
@@ -537,6 +614,17 @@ export const rawData = [
     "text":"But I don't care. I don't care about Nobel Prizes, I care about saving lives just so you understand. We play and we all, you know, do what we have to do. I only have one thing, I don't want to see people killed from parts of the world that are very far away from the United States. And if I have an ability to turn off -- to turn off wars, I want to use that ability because it's people, millions of people.",
     "title":"Speech: Donald Trump Addresses a Board of Peace Meeting in Washington - February 19, 2026",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/doanld-trump-speech-board-of-peace-february-19-2026\/#101"
+  },
+  {
+    "date":"2026-02-19",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":20.0,
+    "mentions":2.0,
+    "text":"Oh, I thought when I saw this note, I'm excited to announce that Norway -- I thought they were going to say that they're giving me the Nobel Prize. Oh, this is less exciting. Oh, it says I'm excited to announce that Norway -- and I'm saying, oh, great, I'm getting the Nobel Prize finally. Finally, they got it right.",
+    "title":"Speech: Donald Trump Addresses a Board of Peace Meeting in Washington - February 19, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/doanld-trump-speech-board-of-peace-february-19-2026\/#100"
   },
   {
     "date":"2026-02-17",
@@ -554,6 +642,17 @@ export const rawData = [
     "type":"Press Conference",
     "media":"Video",
     "place":"Washington, DC",
+    "duration":26.0,
+    "mentions":6.0,
+    "text":"No president's probably ever settled one war. I don't know. Think of it. I did eight. The reason I do it is because it's easy for me to do. And I didn't do it for a Nobel Prize. I did it because I'm saving a lot of lives. I'm trying to settle the final one. I'm trying to do Russia, Ukraine. And when Russia is ready, Ukraine is not, when Ukraine is ready, Russia's not.",
+    "title":"Press Conference: Donald Trump Leads the Press Briefing at the White House - January 20, 2026",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#235"
+  },
+  {
+    "date":"2026-01-20",
+    "type":"Press Conference",
+    "media":"Video",
+    "place":"Washington, DC",
     "duration":25.0,
     "mentions":6.0,
     "text":"I should have gotten the Nobel Prize for each war. But I don't say that. I saved millions and millions of people. And don't let anyone tell you that Norway doesn't control the shots, OK? It's in Norway, Norway controls the shots. We have nothing to do with it. It's a joke. They've lost such prestige. Got all -- that's why I have such respect for Maria doing what she did.",
@@ -565,22 +664,11 @@ export const rawData = [
     "type":"Press Conference",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":23.0,
+    "duration":12.0,
     "mentions":6.0,
-    "text":"She said I don't deserve the Nobel Prize; he does. When she got it. They named, they said wow, that's amazing. I thought President Trump would get it. President Trump deserves it. He ended up eight wars, how nice, right? A good woman. Got all 20 living hostages returned to their families and the remains -- they all came out.",
+    "text":"But they're losing 25,000 people a month on average and I'm trying to get that one done. But no, I feel -- but I feel that Norway has tremendous control over who gets to the Nobel Prize, despite what they say.",
     "title":"Press Conference: Donald Trump Leads the Press Briefing at the White House - January 20, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#147"
-  },
-  {
-    "date":"2026-01-20",
-    "type":"Press Conference",
-    "media":"Video",
-    "place":"Washington, DC",
-    "duration":21.0,
-    "mentions":6.0,
-    "text":"I mean, I guess I'm not blaming them, I didn't call them to help, but I got, you know, the presidents and prime minister together. We knocked heads, we got along and they liked me, I liked them. Every single one of them nominated me for a Nobel Prize. Every one of the wars -- among many other people -- nominated me for a Nobel Prize.",
-    "title":"Press Conference: Donald Trump Leads the Press Briefing at the White House - January 20, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#151"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#236"
   },
   {
     "date":"2026-01-20",
@@ -598,22 +686,22 @@ export const rawData = [
     "type":"Press Conference",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":26.0,
+    "duration":21.0,
     "mentions":6.0,
-    "text":"No president's probably ever settled one war. I don't know. Think of it. I did eight. The reason I do it is because it's easy for me to do. And I didn't do it for a Nobel Prize. I did it because I'm saving a lot of lives. I'm trying to settle the final one. I'm trying to do Russia, Ukraine. And when Russia is ready, Ukraine is not, when Ukraine is ready, Russia's not.",
+    "text":"I mean, I guess I'm not blaming them, I didn't call them to help, but I got, you know, the presidents and prime minister together. We knocked heads, we got along and they liked me, I liked them. Every single one of them nominated me for a Nobel Prize. Every one of the wars -- among many other people -- nominated me for a Nobel Prize.",
     "title":"Press Conference: Donald Trump Leads the Press Briefing at the White House - January 20, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#235"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#151"
   },
   {
     "date":"2026-01-20",
     "type":"Press Conference",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":12.0,
+    "duration":23.0,
     "mentions":6.0,
-    "text":"But they're losing 25,000 people a month on average and I'm trying to get that one done. But no, I feel -- but I feel that Norway has tremendous control over who gets to the Nobel Prize, despite what they say.",
+    "text":"She said I don't deserve the Nobel Prize; he does. When she got it. They named, they said wow, that's amazing. I thought President Trump would get it. President Trump deserves it. He ended up eight wars, how nice, right? A good woman. Got all 20 living hostages returned to their families and the remains -- they all came out.",
     "title":"Press Conference: Donald Trump Leads the Press Briefing at the White House - January 20, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#236"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-conference-briefing-room-january-20-2026\/#147"
   },
   {
     "date":"2026-01-19",
@@ -664,22 +752,22 @@ export const rawData = [
     "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":22.0,
+    "duration":20.0,
     "mentions":3.0,
-    "text":"Uh, I can't think of anybody in history that should get the Nobel Prize more than me. And I don't want to be bragging, but nobody else settled wars. Obama got the Nobel Prize. He had no idea why. He still has no idea. He walks around, he says, I got the Nobel Prize. Why did he get a Nobel Prize? He got it almost immediately upon attaining office and he didn't do anything and he was a bad president.",
+    "text":"So uh, I mean you should get the Nobel Prize for every war you stopped. These were major wars. These were wars that nobody thought could be stopped. President Putin called me and he said about two of the wars that he's been trying to stop them for 10 years, he wasn't able to do it. He couldn't believe it. So in theory, you should get the Nobel Prize for every war you stopped.",
     "title":"Remarks: Donald Trump Meets with Oil and Gas Executives at the White House - January 9, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-oil-gas-executives-january-9-2026\/#220"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-oil-gas-executives-january-9-2026\/#221"
   },
   {
     "date":"2026-01-09",
     "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":20.0,
+    "duration":22.0,
     "mentions":3.0,
-    "text":"So uh, I mean you should get the Nobel Prize for every war you stopped. These were major wars. These were wars that nobody thought could be stopped. President Putin called me and he said about two of the wars that he's been trying to stop them for 10 years, he wasn't able to do it. He couldn't believe it. So in theory, you should get the Nobel Prize for every war you stopped.",
+    "text":"Uh, I can't think of anybody in history that should get the Nobel Prize more than me. And I don't want to be bragging, but nobody else settled wars. Obama got the Nobel Prize. He had no idea why. He still has no idea. He walks around, he says, I got the Nobel Prize. Why did he get a Nobel Prize? He got it almost immediately upon attaining office and he didn't do anything and he was a bad president.",
     "title":"Remarks: Donald Trump Meets with Oil and Gas Executives at the White House - January 9, 2026",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-oil-gas-executives-january-9-2026\/#221"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-oil-gas-executives-january-9-2026\/#220"
   },
   {
     "date":"2026-01-09",
@@ -730,22 +818,11 @@ export const rawData = [
     "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":28.0,
+    "duration":19.0,
     "mentions":4.0,
-    "text":"We ended eight wars. Think of that, eight wars, but we're going to do one more, I think, I hope. I hope. Every time I end a war they say, if President Trump ends that war, he's going to get the Nobel Prize, if I end that war. Well, he won't get it for that war, but if he ever gets it for the next war. Now they're saying, if he ever ends the war with Russia and Ukraine, he's going to get the Nobel Prize. ",
+    "text":"But Iraq nominated us for the Nobel Prize, and it was a great honor. You know, we didn't expect that from Iraq. Iraq has been a much different place since the taking out of Iran, the nuclear capability. Yeah, let's get to another question here. Here we go, this guy's a beauty.",
     "title":"Remarks: Donald Trump Holds a Cabinet Meeting at the White House - December 2, 2025",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-cabinet-meeting-december-2-2025\/#67"
-  },
-  {
-    "date":"2025-12-02",
-    "type":"Remarks",
-    "media":"Video",
-    "place":"Washington, DC",
-    "duration":20.0,
-    "mentions":4.0,
-    "text":"What about the other eight wars, India, Pakistan, think of -- think of all the wars I ended. I should get the Nobel Prize for every war, but I don't want to -- I don't want to be greedy. Actually, the woman who got the Nobel Prize said, you've got to be kidding, Trump deserves the Nobel Prize. That was very nice of her. ",
-    "title":"Remarks: Donald Trump Holds a Cabinet Meeting at the White House - December 2, 2025",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-cabinet-meeting-december-2-2025\/#68"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-cabinet-meeting-december-2-2025\/#440"
   },
   {
     "date":"2025-12-02",
@@ -763,11 +840,22 @@ export const rawData = [
     "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":19.0,
+    "duration":20.0,
     "mentions":4.0,
-    "text":"But Iraq nominated us for the Nobel Prize, and it was a great honor. You know, we didn't expect that from Iraq. Iraq has been a much different place since the taking out of Iran, the nuclear capability. Yeah, let's get to another question here. Here we go, this guy's a beauty.",
+    "text":"What about the other eight wars, India, Pakistan, think of -- think of all the wars I ended. I should get the Nobel Prize for every war, but I don't want to -- I don't want to be greedy. Actually, the woman who got the Nobel Prize said, you've got to be kidding, Trump deserves the Nobel Prize. That was very nice of her. ",
     "title":"Remarks: Donald Trump Holds a Cabinet Meeting at the White House - December 2, 2025",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-cabinet-meeting-december-2-2025\/#440"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-cabinet-meeting-december-2-2025\/#68"
+  },
+  {
+    "date":"2025-12-02",
+    "type":"Remarks",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":28.0,
+    "mentions":4.0,
+    "text":"We ended eight wars. Think of that, eight wars, but we're going to do one more, I think, I hope. I hope. Every time I end a war they say, if President Trump ends that war, he's going to get the Nobel Prize, if I end that war. Well, he won't get it for that war, but if he ever gets it for the next war. Now they're saying, if he ever ends the war with Russia and Ukraine, he's going to get the Nobel Prize. ",
+    "title":"Remarks: Donald Trump Holds a Cabinet Meeting at the White House - December 2, 2025",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-cabinet-meeting-december-2-2025\/#67"
   },
   {
     "date":"2025-11-19",
@@ -787,28 +875,6 @@ export const rawData = [
     "place":"Social Media",
     "duration":0.0,
     "mentions":0.0,
-    "text":"RT @NewtGingrich The New York Post report on the Nobel Peace Prize Winner dedicating her prize to President Trump may be a bigger honor than if the Committee had given the prize directly to the President. As the Post reported \u201c Venezuelan opposition leader Mar\u00eda Corina Machado on Friday said her historic Nobel Peace Prize isn\u2019t just a victory for her embattled nation \u2014 it\u2019s also a tribute to President Donald Trump, whose policies have \u201crestored democracy and freedom in the Americas.\u201d \u201cI dedicated this award to the Venezuelan people and President Trump because I believe that\u2019s absolutely fair. We, the Venezuelan people, are absolutely grateful to President Trump for the way he has supported democracy and freedom in the Americas.\u201d Remember she is praising him for working on Venezuela while his public focus has been on Gaza and Ukraine. President Trump\u2019s reach and ability to multitask is historic.",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115522186645083678.jpg"
-  },
-  {
-    "date":"2025-11-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
-    "text":"https:\/\/ thehill.com\/homenews\/house\/554 7437-luna-endorses-trump-nobel\/",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115522288424489358.jpg"
-  },
-  {
-    "date":"2025-11-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
     "text":"https:\/\/ m.independent.ie\/sport\/soccer\/ fifa-president-gianni-infantino-calls-for-donald-trump-to-be-awarded-nobel-peace-prize-after-gaza-ceasefire\/a1762644450.html",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115521775550752201.jpg"
@@ -820,9 +886,31 @@ export const rawData = [
     "place":"Social Media",
     "duration":0.0,
     "mentions":0.0,
+    "text":"RT @NewtGingrich The New York Post report on the Nobel Peace Prize Winner dedicating her prize to President Trump may be a bigger honor than if the Committee had given the prize directly to the President. As the Post reported \u201c Venezuelan opposition leader Mar\u00eda Corina Machado on Friday said her historic Nobel Peace Prize isn\u2019t just a victory for her embattled nation \u2014 it\u2019s also a tribute to President Donald Trump, whose policies have \u201crestored democracy and freedom in the Americas.\u201d \u201cI dedicated this award to the Venezuelan people and President Trump because I believe that\u2019s absolutely fair. We, the Venezuelan people, are absolutely grateful to President Trump for the way he has supported democracy and freedom in the Americas.\u201d Remember she is praising him for working on Venezuela while his public focus has been on Gaza and Ukraine. President Trump\u2019s reach and ability to multitask is historic.",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115522186645083678.jpg"
+  },
+  {
+    "date":"2025-11-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
     "text":"https:\/\/ nypost.com\/2025\/10\/10\/us-news\/ nobel-peace-prize-winner-maria-corina-machado-dedicates-it-to-trump\/",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115522240748429827.jpg"
+  },
+  {
+    "date":"2025-11-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"https:\/\/ thehill.com\/homenews\/house\/554 7437-luna-endorses-trump-nobel\/",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115522288424489358.jpg"
   },
   {
     "date":"2025-10-30",
@@ -919,6 +1007,17 @@ export const rawData = [
     "place":"Social Media",
     "duration":0.0,
     "mentions":0.0,
+    "text":"Thank you!!! https:\/\/www. newsmax.com\/politics\/rjc-nobel -peace-prize-trump\/2025\/10\/09\/id\/1229677\/",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115347290009466197.jpg"
+  },
+  {
+    "date":"2025-10-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
     "text":"Thank you Washington Post. Wow!!! https:\/\/www. washingtonpost.com\/opinions\/20 25\/10\/09\/gaza-ceasefire-deal-trump-nobel-prize\/",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115347456920917051.jpg"
@@ -941,31 +1040,9 @@ export const rawData = [
     "place":"Social Media",
     "duration":0.0,
     "mentions":0.0,
-    "text":"Thank you!!! https:\/\/www. newsmax.com\/politics\/rjc-nobel -peace-prize-trump\/2025\/10\/09\/id\/1229677\/",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115347290009466197.jpg"
-  },
-  {
-    "date":"2025-10-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
     "text":"https:\/\/ web.breitbart.com\/videos\/peace -through-strength-trump-s-gaza-deal-why-he-deserves-the-nobel-with-matt-boyle-and-joel-pollak",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/115347744039385712.jpg"
-  },
-  {
-    "date":"2025-09-30",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Quantico, VA",
-    "duration":16.0,
-    "mentions":2.0,
-    "text":"And he'll get -- the Nobel Prize will go to a writer. No, but we'll see what happens. But it'll be a big insult to our country, I will tell you that. I don't want it. I want the country to get it. It should get it because there's never been anything like it. Think of it. So if this happens, I think it will.",
-    "title":"Speech: Donald Trump Addresses Military Leadership in Quantico, Virginia - September 30, 2025",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-department-of-defense-leaders-quantico-september-30-2025\/#50"
   },
   {
     "date":"2025-09-30",
@@ -977,6 +1054,17 @@ export const rawData = [
     "text":"I got that one done and I'm very proud of it. So if this works out, we'll have eight, eight in eight months. That's pretty good. Nobody's ever done that. Will you get the Nobel Prize? Absolutely not. They'll give it -- they'll give it to some guy that didn't do a damn thing. They'll give it to a guy that wrote a book about the mind of Donald Trump and what it took to solve the wars.",
     "title":"Speech: Donald Trump Addresses Military Leadership in Quantico, Virginia - September 30, 2025",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-department-of-defense-leaders-quantico-september-30-2025\/#49"
+  },
+  {
+    "date":"2025-09-30",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Quantico, VA",
+    "duration":16.0,
+    "mentions":2.0,
+    "text":"And he'll get -- the Nobel Prize will go to a writer. No, but we'll see what happens. But it'll be a big insult to our country, I will tell you that. I don't want it. I want the country to get it. It should get it because there's never been anything like it. Think of it. So if this happens, I think it will.",
+    "title":"Speech: Donald Trump Addresses Military Leadership in Quantico, Virginia - September 30, 2025",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-department-of-defense-leaders-quantico-september-30-2025\/#50"
   },
   {
     "date":"2025-09-23",
@@ -1056,6 +1144,17 @@ export const rawData = [
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114933034937039075.jpg"
   },
   {
+    "date":"2025-07-28",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"\u201cTrump deserves the Nobel Peace Prize, but the left will never admit it\u201d https:\/\/ thehill.com\/opinion\/white-hous e\/5420916-trump-deserves-the-nobel-peace-prize-but-the-left-will-never-admit-it\/",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114933034937039075.jpg"
+  },
+  {
     "date":"2025-07-21",
     "type":"Social Media",
     "media":"Social Media",
@@ -1065,6 +1164,28 @@ export const rawData = [
     "text":"\u201cLouisiana's Tunica-Biloxi Tribe to nominate President Donald Trump for Nobel Peace Prize\u201d https:\/\/www. citynewsokc.com\/opinion\/louisi anas-tunica-biloxi-tribe-to-nominate-president-donald-trump-for-nobel-peace-prize\/article_6d6960a9-3b5b-4ed8-a769-264049397354.html",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114893444758138173.jpg"
+  },
+  {
+    "date":"2025-07-21",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"\u201cLouisiana's Tunica-Biloxi Tribe to nominate President Donald Trump for Nobel Peace Prize\u201d https:\/\/www. citynewsokc.com\/opinion\/louisi anas-tunica-biloxi-tribe-to-nominate-president-donald-trump-for-nobel-peace-prize\/article_6d6960a9-3b5b-4ed8-a769-264049397354.html",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114893444758138173.jpg"
+  },
+  {
+    "date":"2025-07-10",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"Thank you USA TODAY. So nice!  \u201cTrump deserves Nobel Peace Prize. He's achieved more than those who've won before\u201d https:\/\/www. usatoday.com\/story\/opinion\/col umnist\/2025\/07\/10\/trump-netanyahu-nobel-prize-israel-iran\/84505423007\/",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114832587355133963.jpg"
   },
   {
     "date":"2025-07-10",
@@ -1119,7 +1240,7 @@ export const rawData = [
     "mentions":0.0,
     "text":"https:\/\/www. foxnews.com\/politics\/trump-nom inated-nobel-peace-prize-over-iran-israel-ceasefire-deal",
     "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114738897443252470.jpg"
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114738890936166361.jpg"
   },
   {
     "date":"2025-06-24",
@@ -1141,18 +1262,7 @@ export const rawData = [
     "mentions":0.0,
     "text":"https:\/\/www. foxnews.com\/politics\/trump-nom inated-nobel-peace-prize-over-iran-israel-ceasefire-deal",
     "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114738890936166361.jpg"
-  },
-  {
-    "date":"2025-06-20",
-    "type":"Press Gaggle",
-    "media":"Video",
-    "place":"Morristown, NJ",
-    "duration":19.0,
-    "mentions":2.0,
-    "text":"Well, they should give me the Nobel Prize for Rwanda, and, uh, if you look, the Congo, or you could say Serbia, Kosovo. You could say a lot of them. You could say, uh, I mean, the big one is India and Pakistan. You could -- I should have gotten it four or five times. I should get it for the, uh, I would think the Abraham Accords would be a good one too.",
-    "title":"Press Gaggle: Donald Trump Speaks to Reporters After Air Force One Arrival - June 20, 2025",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-after-air-force-one-arrival-june-20-2025\/#36"
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114738897443252470.jpg"
   },
   {
     "date":"2025-06-20",
@@ -1164,6 +1274,17 @@ export const rawData = [
     "text":"I am very happy to report that I have arranged, along with Secretary of State Marco Rubio, a wonderful Treaty between the Democratic Republic of the Congo, and the Republic of Rwanda, in their War, which was known for violent bloodshed and death, more so even than most other Wars, and has gone on for decades. Representatives from Rwanda and the Congo will be in Washington on Monday to sign Documents. This is a Great Day for Africa and, quite frankly, a Great Day for the World! I won\u2019t get a Nobel Peace Prize for this, I won\u2019t get a Nobel Peace Prize for stopping the War between India and Pakistan, I won\u2019t get a Nobel Peace Prize for stopping the War between Serbia and Kosovo, I won\u2019t get a Nobel Peace Prize for keeping Peace between Egypt and Ethiopia (A massive Ethiopian built dam, stupidly financed by the United States of America, substantially reduces the water flowing into The Nile River), and I won\u2019t get a Nobel Peace Prize for doing the Abraham Accords in the Middle East which, if all goes well, will be loaded to the brim with additional Countries signing on, and will unify the Middle East for the first time in \u201cThe Ages!\u201d No, I won\u2019t get a Nobel Peace Prize no matter what I do, including Russia\/Ukraine, and Israel\/Iran, whatever those outcomes may be, but the people know, and that\u2019s all that matters to me!",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-truthsocial\/114717932061341718.jpg"
+  },
+  {
+    "date":"2025-06-20",
+    "type":"Press Gaggle",
+    "media":"Video",
+    "place":"Morristown, NJ",
+    "duration":19.0,
+    "mentions":2.0,
+    "text":"Well, they should give me the Nobel Prize for Rwanda, and, uh, if you look, the Congo, or you could say Serbia, Kosovo. You could say a lot of them. You could say, uh, I mean, the big one is India and Pakistan. You could -- I should have gotten it four or five times. I should get it for the, uh, I would think the Abraham Accords would be a good one too.",
+    "title":"Press Gaggle: Donald Trump Speaks to Reporters After Air Force One Arrival - June 20, 2025",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-after-air-force-one-arrival-june-20-2025\/#36"
   },
   {
     "date":"2025-06-20",
@@ -1236,22 +1357,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Las Vegas, NV",
-    "duration":16.0,
+    "duration":34.0,
     "mentions":2.0,
-    "text":"They didn't have money. They didn't have money. And I was looking to help them. You know, we did a thing called the Abraham Accords and was -- anybody else would have been given the Nobel Prize. Me? They gave Obama the Nobel Prize. He didn't even know why the hell he got it, right? Remember? [Audience boos] He still doesn't.",
+    "text":"He got elected, and they announced he's getting the Nobel Prize. I got elected in a much bigger, better, crazier election, but they gave him the Nobel Prize. \"Ladies and gentlemen, the Nobel Prize will be won by Barack Hussein Obama.\" [Audience boos] Right? Barack Hussein Obama got the Nobel Prize. He didn't even know what -- he actually asked, \"Why did I get it? Does anybody know?\" Right at the beginning, the early seconds of his administration, and he didn't do a good job either.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Las Vegas - October 24, 2024",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-las-vegas-october-24-2024\/#87"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-las-vegas-october-24-2024\/#88"
   },
   {
     "date":"2024-10-24",
     "type":"Speech",
     "media":"Video",
     "place":"Las Vegas, NV",
-    "duration":34.0,
+    "duration":16.0,
     "mentions":2.0,
-    "text":"He got elected, and they announced he's getting the Nobel Prize. I got elected in a much bigger, better, crazier election, but they gave him the Nobel Prize. \"Ladies and gentlemen, the Nobel Prize will be won by Barack Hussein Obama.\" [Audience boos] Right? Barack Hussein Obama got the Nobel Prize. He didn't even know what -- he actually asked, \"Why did I get it? Does anybody know?\" Right at the beginning, the early seconds of his administration, and he didn't do a good job either.",
+    "text":"They didn't have money. They didn't have money. And I was looking to help them. You know, we did a thing called the Abraham Accords and was -- anybody else would have been given the Nobel Prize. Me? They gave Obama the Nobel Prize. He didn't even know why the hell he got it, right? Remember? [Audience boos] He still doesn't.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Las Vegas - October 24, 2024",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-las-vegas-october-24-2024\/#88"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-las-vegas-october-24-2024\/#87"
   },
   {
     "date":"2024-10-10",
@@ -1302,17 +1423,6 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Mint Hill, NC",
-    "duration":22.0,
-    "mentions":3.0,
-    "text":"No. Then, she said, \"Look at his rhetoric, he's going to start wars.\" I said, \"No, my rhetoric is going to keep us out of wars.\" And that's what happened. I kept you out of wars. My rhetoric kept you out of wars. I stopped wars from happening. If it were somebody else, they would have gotten five Nobel Prizes.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Mint Hill, North Carolina - September 25, 2024",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-mint-hill-north-carolina-september-25-2024\/#150"
-  },
-  {
-    "date":"2024-09-25",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Mint Hill, NC",
     "duration":24.0,
     "mentions":3.0,
     "text":"But I don't care about that with the Nobel Prize. I had so many people, \"You should get the Nobel Prize.\" I said, \"Don't worry about it.\" They don't get the Nobel Prize to certain people. But these are the people that get things done. These are the people that understand strength and they understand peace because we will restore peace through strength.",
@@ -1329,6 +1439,17 @@ export const rawData = [
     "text":"I never even got a mention, and I wouldn't because I happen to be a different kind of a person. And the fake news treats me much differently than they treat other people. Obama got a Nobel Peace Prize, and he didn't even do -- he said, \"Why did I get it?\" He had no idea. It was immediate as soon as he walked into office, practically.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Mint Hill, North Carolina - September 25, 2024",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-mint-hill-north-carolina-september-25-2024\/#151"
+  },
+  {
+    "date":"2024-09-25",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Mint Hill, NC",
+    "duration":22.0,
+    "mentions":3.0,
+    "text":"No. Then, she said, \"Look at his rhetoric, he's going to start wars.\" I said, \"No, my rhetoric is going to keep us out of wars.\" And that's what happened. I kept you out of wars. My rhetoric kept you out of wars. I stopped wars from happening. If it were somebody else, they would have gotten five Nobel Prizes.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Mint Hill, North Carolina - September 25, 2024",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-mint-hill-north-carolina-september-25-2024\/#150"
   },
   {
     "date":"2024-08-21",
@@ -1378,23 +1499,23 @@ export const rawData = [
     "date":"2023-10-07",
     "type":"Speech",
     "media":"Video",
-    "place":"Waterloo, IA",
-    "duration":28.0,
-    "mentions":1.0,
-    "text":"So if you think about it, four years ago we did something that, everyone said, \"Trump is going to get the Nobel Peace Prize.\" I said, \"No, I won't because they won't do that.\" They gave it to Obama immediately upon taking office and he actually said he has no idea what he got it for. I did more deals to save people's lives, but I did something called the Abraham Accords with some tremendously talented people in the administration.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Waterloo, Iowa - October 7, 2023",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-waterloo-iowa-october-7-2023\/#117"
-  },
-  {
-    "date":"2023-10-07",
-    "type":"Speech",
-    "media":"Video",
     "place":"Cedar Rapids, IA",
     "duration":23.0,
     "mentions":1.0,
     "text":"And I can say this, if I'm elected, I'm the only one that can say it, you will never have World War III. You will not have World War III. Less than four years ago, we had the historic Abraham Accords, which everyone said, \"When will you get your Nobel Peace Prize?\" I should have. I had five things I should have gotten a Nobel Prize, but I said, \"I'm not going to get one.\" They gave one to Obama when he got elected.",
     "title":"Speech: Donald Trump Holds a Campaign Event in Cedar Rapids, Iowa - October 7, 2023",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-event-cedar-rapids-iowa-october-7-2023\/#179"
+  },
+  {
+    "date":"2023-10-07",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Waterloo, IA",
+    "duration":28.0,
+    "mentions":1.0,
+    "text":"So if you think about it, four years ago we did something that, everyone said, \"Trump is going to get the Nobel Peace Prize.\" I said, \"No, I won't because they won't do that.\" They gave it to Obama immediately upon taking office and he actually said he has no idea what he got it for. I did more deals to save people's lives, but I did something called the Abraham Accords with some tremendously talented people in the administration.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Waterloo, Iowa - October 7, 2023",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-waterloo-iowa-october-7-2023\/#117"
   },
   {
     "date":"2023-09-13",
@@ -1480,9 +1601,9 @@ export const rawData = [
     "place":"Traverse City, MI",
     "duration":17.0,
     "mentions":2.0,
-    "text":"We don't know where it is. You don't know where it is. Some people have never heard of the places. But they're places and they're people, they're human beings. And I said, \"Tell them we're gonna do it, but you have to make peace.\" And we got them together, we made peace. And they actually nominated me for Nobel Peace Prize.",
+    "text":"I just heard today, I thought it was three, I got four, four Nobel Peace Prizes. Can you believe it? One for the Middle East. Ru -- one for Kosovo-Serbia. I mean whe -- they want to make a trade deal. They're each fighting each other for many decades. They're fighting, killing each other. You've read it.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Traverse City, Michigan - November 2, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-traverse-city-michigan-november-2-2020\/#96"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-traverse-city-michigan-november-2-2020\/#93"
   },
   {
     "date":"2020-11-02",
@@ -1491,9 +1612,9 @@ export const rawData = [
     "place":"Traverse City, MI",
     "duration":17.0,
     "mentions":2.0,
-    "text":"I just heard today, I thought it was three, I got four, four Nobel Peace Prizes. Can you believe it? One for the Middle East. Ru -- one for Kosovo-Serbia. I mean whe -- they want to make a trade deal. They're each fighting each other for many decades. They're fighting, killing each other. You've read it.",
+    "text":"We don't know where it is. You don't know where it is. Some people have never heard of the places. But they're places and they're people, they're human beings. And I said, \"Tell them we're gonna do it, but you have to make peace.\" And we got them together, we made peace. And they actually nominated me for Nobel Peace Prize.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Traverse City, Michigan - November 2, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-traverse-city-michigan-november-2-2020\/#93"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-traverse-city-michigan-november-2-2020\/#96"
   },
   {
     "date":"2020-10-28",
@@ -1522,11 +1643,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Manchester, NH",
-    "duration":29.0,
+    "duration":28.0,
     "mentions":3.0,
-    "text":"When I say Nobel Prize, nomination. I don't know, you know, I don't know, I don't know -- but with Serbia. So now we have Armenia. Look at the Armenia. They are (cheering) incredible people. They're fighting like hell, right? They're fighting like hell. (cheering) And you know what? We're gonna get something done because -- [Audience member calls out \"I love you\"] -- Thank you, and I love you, too.",
+    "text":"You know, Armenia? We're working on that. You know, we're working. We did it with Kosovo and Serbia. Do you believe, I got three nominations for the Nobel Peace Prize? Can you believe it? Can you believe it? The Middle East, we're doing peace. I did it the opposite way of what these fools did for years. We -- we just signed the third Sudan yesterday, we signed.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Manchester, New Hampshire - October 25, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-manchester-new-hampshire-october-25-2020\/#121"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-manchester-new-hampshire-october-25-2020\/#113"
   },
   {
     "date":"2020-10-25",
@@ -1544,11 +1665,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Manchester, NH",
-    "duration":28.0,
+    "duration":29.0,
     "mentions":3.0,
-    "text":"You know, Armenia? We're working on that. You know, we're working. We did it with Kosovo and Serbia. Do you believe, I got three nominations for the Nobel Peace Prize? Can you believe it? Can you believe it? The Middle East, we're doing peace. I did it the opposite way of what these fools did for years. We -- we just signed the third Sudan yesterday, we signed.",
+    "text":"When I say Nobel Prize, nomination. I don't know, you know, I don't know, I don't know -- but with Serbia. So now we have Armenia. Look at the Armenia. They are (cheering) incredible people. They're fighting like hell, right? They're fighting like hell. (cheering) And you know what? We're gonna get something done because -- [Audience member calls out \"I love you\"] -- Thank you, and I love you, too.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Manchester, New Hampshire - October 25, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-manchester-new-hampshire-october-25-2020\/#113"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-manchester-new-hampshire-october-25-2020\/#121"
   },
   {
     "date":"2020-10-20",
@@ -1599,22 +1720,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Johnstown, PA",
-    "duration":28.0,
+    "duration":32.0,
     "mentions":2.0,
-    "text":"I also recognize Israeli sovereignty over the Golan Heights, 52 years they've been trying to get that. And instead of endless war, we're forging peace in the Middle East. Did you see the deals we made? I actually got nominated for a Nobel Peace Prize. The press didn't cover it and that's OK. The press didn't cover it, Mike.",
+    "text":"I got nominated for three Nobel Peace Prizes. I did more in 47 months than Joe Biden did in 47 years and that's true. Now Biden is pushing the most far-left agenda ever put forward by a Presidential nominee. He's going to ruin your energy. He's going to ruin your state. The Biden plan would destroy Social Security and destroy protections for pre-existing conditions because there's no money.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Johnstown, Pennsylvania - October 13, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-johnstown-pennsylvania-october-13-2020\/#142"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-johnstown-pennsylvania-october-13-2020\/#143"
   },
   {
     "date":"2020-10-13",
     "type":"Speech",
     "media":"Video",
     "place":"Johnstown, PA",
-    "duration":32.0,
+    "duration":28.0,
     "mentions":2.0,
-    "text":"I got nominated for three Nobel Peace Prizes. I did more in 47 months than Joe Biden did in 47 years and that's true. Now Biden is pushing the most far-left agenda ever put forward by a Presidential nominee. He's going to ruin your energy. He's going to ruin your state. The Biden plan would destroy Social Security and destroy protections for pre-existing conditions because there's no money.",
+    "text":"I also recognize Israeli sovereignty over the Golan Heights, 52 years they've been trying to get that. And instead of endless war, we're forging peace in the Middle East. Did you see the deals we made? I actually got nominated for a Nobel Peace Prize. The press didn't cover it and that's OK. The press didn't cover it, Mike.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Johnstown, Pennsylvania - October 13, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-johnstown-pennsylvania-october-13-2020\/#143"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-johnstown-pennsylvania-october-13-2020\/#142"
   },
   {
     "date":"2020-10-12",
@@ -1687,22 +1808,22 @@ export const rawData = [
     "type":"Interview",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":12.0,
+    "duration":17.0,
     "mentions":2.0,
-    "text":"Yes. we're going to have more countries come in. And they're -- they're all lined up already. It's -- like I've done it totally different. They put me up for a Nobel Prize -- two Nobel Prizes, that in Kosovo, Serbia, too.",
+    "text":"No, but I know -- but the press doesn't even write about it. Not that I need that, but the press doesn't -- think of it, you get nominated for a Nobel Prize, you don't even get the -- a story. They don't even write about it. They don't even talk about it. It's disgusting, frankly. Obama got one. Nobody even -- like his first couple of weeks in office, nobody even knew what he did.",
     "title":"Interview: Maria Bartiromo Interviews Donald Trump on Fox Business - October 8, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-business-maria-bartiromo-october-8-2020\/#346"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-business-maria-bartiromo-october-8-2020\/#348"
   },
   {
     "date":"2020-10-08",
     "type":"Interview",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":17.0,
+    "duration":12.0,
     "mentions":2.0,
-    "text":"No, but I know -- but the press doesn't even write about it. Not that I need that, but the press doesn't -- think of it, you get nominated for a Nobel Prize, you don't even get the -- a story. They don't even write about it. They don't even talk about it. It's disgusting, frankly. Obama got one. Nobody even -- like his first couple of weeks in office, nobody even knew what he did.",
+    "text":"Yes. we're going to have more countries come in. And they're -- they're all lined up already. It's -- like I've done it totally different. They put me up for a Nobel Prize -- two Nobel Prizes, that in Kosovo, Serbia, too.",
     "title":"Interview: Maria Bartiromo Interviews Donald Trump on Fox Business - October 8, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-business-maria-bartiromo-october-8-2020\/#348"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-business-maria-bartiromo-october-8-2020\/#346"
   },
   {
     "date":"2020-10-01",
@@ -1731,11 +1852,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Duluth, MN",
-    "duration":19.0,
+    "duration":29.0,
     "mentions":4.0,
-    "text":"I have to tell you because they refused to write it. When Obama got his Nobel Prize, they didn't -- I mean it was the biggest story I've ever seen, right? And he didn't even know why he got it, he got it like immediately upon taking office, what a difference. But I told my first lady, I told our first lady, darling, you're going to be so proud of me tonight.",
+    "text":"I said it's impossible. It's a nomination for the Nobel Peace award, it's impossible, Guess what? It ended, we got nothing. Then, three days later, we got nothing. And on the third time, the third time, I said let's not even watch, we're not going to get anything. These people are sick, but I did more and 47 months than sleepy Joe Biden did in 47 years and now, he's pushing the most far-left platform in history.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Duluth, Minnesota - September 30, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-duluth-minnesota-september-30-2020\/#86"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-duluth-minnesota-september-30-2020\/#90"
   },
   {
     "date":"2020-09-30",
@@ -1753,11 +1874,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Duluth, MN",
-    "duration":29.0,
+    "duration":19.0,
     "mentions":4.0,
-    "text":"I said it's impossible. It's a nomination for the Nobel Peace award, it's impossible, Guess what? It ended, we got nothing. Then, three days later, we got nothing. And on the third time, the third time, I said let's not even watch, we're not going to get anything. These people are sick, but I did more and 47 months than sleepy Joe Biden did in 47 years and now, he's pushing the most far-left platform in history.",
+    "text":"I have to tell you because they refused to write it. When Obama got his Nobel Prize, they didn't -- I mean it was the biggest story I've ever seen, right? And he didn't even know why he got it, he got it like immediately upon taking office, what a difference. But I told my first lady, I told our first lady, darling, you're going to be so proud of me tonight.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Duluth, Minnesota - September 30, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-duluth-minnesota-september-30-2020\/#90"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-duluth-minnesota-september-30-2020\/#86"
   },
   {
     "date":"2020-09-28",
@@ -1775,22 +1896,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Middletown, PA",
-    "duration":17.0,
+    "duration":21.0,
     "mentions":5.0,
-    "text":"They had another story that this time -- that cleaning up the ranch -- another one, another one, another one, got to the commercial, never ended, got back a little tiny piece and I said they didn't cover two Nobel Prizes. I got two in one week, did you ever hear that one? For different things, totally unrelated.",
+    "text":"He got a Nobel Prize and he didn't have any idea why he got it. And then he started dropping bombs two weeks later on someplace. That didn't work out, couldn't work out because he had John Kerry negotiating who was the worst, incompetent. [Audience Booing] No, it's so sad that Iran -- that horrible deal.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Middletown, Pennsylvania - September 26, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-middletown-pennsylvania-september-26-2020\/#133"
-  },
-  {
-    "date":"2020-09-26",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Middletown, PA",
-    "duration":24.0,
-    "mentions":5.0,
-    "text":"My only complaint is, I should have gotten about seven or eight because if you knew some of the other -- some of the other things I've done are much better. I should have gotten seven, but the fake news never even put it on. And somebody had a show, where they said the amount of time devoted to Donald Trump's Nobel Peace Prize, two of them, zero on the network, zero.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Middletown, Pennsylvania - September 26, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-middletown-pennsylvania-september-26-2020\/#134"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-middletown-pennsylvania-september-26-2020\/#128"
   },
   {
     "date":"2020-09-26",
@@ -1819,22 +1929,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Middletown, PA",
-    "duration":21.0,
+    "duration":17.0,
     "mentions":5.0,
-    "text":"He got a Nobel Prize and he didn't have any idea why he got it. And then he started dropping bombs two weeks later on someplace. That didn't work out, couldn't work out because he had John Kerry negotiating who was the worst, incompetent. [Audience Booing] No, it's so sad that Iran -- that horrible deal.",
+    "text":"They had another story that this time -- that cleaning up the ranch -- another one, another one, another one, got to the commercial, never ended, got back a little tiny piece and I said they didn't cover two Nobel Prizes. I got two in one week, did you ever hear that one? For different things, totally unrelated.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Middletown, Pennsylvania - September 26, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-middletown-pennsylvania-september-26-2020\/#128"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-middletown-pennsylvania-september-26-2020\/#133"
   },
   {
-    "date":"2020-09-25",
+    "date":"2020-09-26",
     "type":"Speech",
     "media":"Video",
-    "place":"Newport News, VA",
-    "duration":23.0,
-    "mentions":2.0,
-    "text":"The Nobel Peace Prize, right, two, two for different things. For Kosovo and Serbia, we stopped them from killing each other. It was very nice and they don't have to kill each other. They've been killing each other for a long time. Kosovo and Serbia, it was great, it was great. And we got a nomination for Israel and you look at Bahrain, UAE, that's just the beginning.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Newport News, Virginia - September 25, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-newport-news-virginia-september-25-2020\/#139"
+    "place":"Middletown, PA",
+    "duration":24.0,
+    "mentions":5.0,
+    "text":"My only complaint is, I should have gotten about seven or eight because if you knew some of the other -- some of the other things I've done are much better. I should have gotten seven, but the fake news never even put it on. And somebody had a show, where they said the amount of time devoted to Donald Trump's Nobel Peace Prize, two of them, zero on the network, zero.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Middletown, Pennsylvania - September 26, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-middletown-pennsylvania-september-26-2020\/#134"
   },
   {
     "date":"2020-09-25",
@@ -1848,15 +1958,15 @@ export const rawData = [
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-newport-news-virginia-september-25-2020\/#140"
   },
   {
-    "date":"2020-09-24",
-    "type":"Press Gaggle",
+    "date":"2020-09-25",
+    "type":"Speech",
     "media":"Video",
-    "place":"Washington, DC",
-    "duration":18.0,
-    "mentions":1.0,
-    "text":"Well, it was an honor to be nominated for two Nobel Prizes. So that was an honor. And we'll see what's happening. I know that China now, and India, are having difficulty, and very -- very substantial difficulty. And hopefully they'll be able to work that out. If we can help, we'd love to help.",
-    "title":"Press Gaggle: Donald Trump Speaks to the Press Before Marine One Departure - September 24, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-marine-one-departure-september-24-2020\/#30"
+    "place":"Newport News, VA",
+    "duration":23.0,
+    "mentions":2.0,
+    "text":"The Nobel Peace Prize, right, two, two for different things. For Kosovo and Serbia, we stopped them from killing each other. It was very nice and they don't have to kill each other. They've been killing each other for a long time. Kosovo and Serbia, it was great, it was great. And we got a nomination for Israel and you look at Bahrain, UAE, that's just the beginning.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Newport News, Virginia - September 25, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-newport-news-virginia-september-25-2020\/#139"
   },
   {
     "date":"2020-09-24",
@@ -1868,6 +1978,17 @@ export const rawData = [
     "text":"You saw what is happening there. In fact, I was nominated for two Nobel Peace prizes last week. You know the story. You know the story. And I told our great first lady. I said, \"First lady, I was nominated for that Nobel Peace Prize. I'm going to come home early and I'm going to watch it on NBC News,\" which is one of the biggest scam jobs I've ever seen.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Jacksonville, Florida - September 24, 2020",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-jacksonville-florida-september-24-2020\/#121"
+  },
+  {
+    "date":"2020-09-24",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Jacksonville, FL",
+    "duration":30.0,
+    "mentions":5.0,
+    "text":"This is very embarrassing.\" But then it was okay because two days later, I got nominated again. That was for Israel. I got nominated again. And I remember when -- remember when Obama got -- they said, \"Ladies and gentlemen, Barack Hussein Obama has just been nominated for the Nobel Peace Prize.\" [Audience Boos] So what happened -- so what happened -- I said, \"First lady, I just got nominated again.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Jacksonville, Florida - September 24, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-jacksonville-florida-september-24-2020\/#124"
   },
   {
     "date":"2020-09-24",
@@ -1893,14 +2014,14 @@ export const rawData = [
   },
   {
     "date":"2020-09-24",
-    "type":"Speech",
+    "type":"Press Gaggle",
     "media":"Video",
-    "place":"Jacksonville, FL",
-    "duration":30.0,
-    "mentions":5.0,
-    "text":"This is very embarrassing.\" But then it was okay because two days later, I got nominated again. That was for Israel. I got nominated again. And I remember when -- remember when Obama got -- they said, \"Ladies and gentlemen, Barack Hussein Obama has just been nominated for the Nobel Peace Prize.\" [Audience Boos] So what happened -- so what happened -- I said, \"First lady, I just got nominated again.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Jacksonville, Florida - September 24, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-jacksonville-florida-september-24-2020\/#124"
+    "place":"Washington, DC",
+    "duration":18.0,
+    "mentions":1.0,
+    "text":"Well, it was an honor to be nominated for two Nobel Prizes. So that was an honor. And we'll see what's happening. I know that China now, and India, are having difficulty, and very -- very substantial difficulty. And hopefully they'll be able to work that out. If we can help, we'd love to help.",
+    "title":"Press Gaggle: Donald Trump Speaks to the Press Before Marine One Departure - September 24, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-press-gaggle-marine-one-departure-september-24-2020\/#30"
   },
   {
     "date":"2020-09-24",
@@ -1912,28 +2033,6 @@ export const rawData = [
     "text":"Never even mentioned. When Barack Obama got his Nobel Prize, like immediately after he got elected, they asked him why did you get it, he had no clue. Nobody knew. Nobody knew. And it was a big story. Breaking news. We have breaking news. They didn't have breaking news when I got it, but that's why we understand the press.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Jacksonville, Florida - September 24, 2020",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-jacksonville-florida-september-24-2020\/#126"
-  },
-  {
-    "date":"2020-09-21",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Swanton, OH",
-    "duration":22.0,
-    "mentions":5.0,
-    "text":"It was like right at the very beginning. He didn't do anything, he did nothing and he got nominated. It was the biggest story I've ever seen, but that's OK. In the meantime, we're President and they're not, right? We, we, no, it is true. You would think if you're nominated for the Nobel Prize you'd get like, maybe like a half a cent.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Swanton, Ohio - September 21, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#153"
-  },
-  {
-    "date":"2020-09-21",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Swanton, OH",
-    "duration":18.0,
-    "mentions":5.0,
-    "text":"I also recognize Israeli sovereignty over the Golan Heights, and instead of endless wars, we are forging peace all over the Middle East and you saw that. And I'm the only man that got nominated for a Nobel Peace Prize and I didn't get any press. They wouldn't cover it, right? [Audience Boos] For two of them.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Swanton, Ohio - September 21, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#147"
   },
   {
     "date":"2020-09-21",
@@ -1953,6 +2052,17 @@ export const rawData = [
     "place":"Swanton, OH",
     "duration":25.0,
     "mentions":5.0,
+    "text":"And I'm saying, first lady, this is getting a little embarrassing. With 20 minutes into a half-hour show, they haven't mentioned the Nobel Peace Prize, and then it went through the whole show and they never mentioned. I got nominated for a second one, they never mentioned. And when Barack Obama, Barack-Hussein Obama got nominated, no, when Barack -- when Barack-Hussein Obama got nominated, he didn't know why he was nominated.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Swanton, Ohio - September 21, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#152"
+  },
+  {
+    "date":"2020-09-21",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Swanton, OH",
+    "duration":25.0,
+    "mentions":5.0,
     "text":"I was nominated, not once but twice, for totally separate events by different people, great people. First lady, I was nominated for the Nobel Peace Prize. I was like this, I was nominated. Yeah, I know, it's a big deal for our country, right? And she said, oh, that's good. Let's turn on the evening news.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Swanton, Ohio - September 21, 2020",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#150"
@@ -1962,22 +2072,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Swanton, OH",
-    "duration":25.0,
+    "duration":18.0,
     "mentions":5.0,
-    "text":"And I'm saying, first lady, this is getting a little embarrassing. With 20 minutes into a half-hour show, they haven't mentioned the Nobel Peace Prize, and then it went through the whole show and they never mentioned. I got nominated for a second one, they never mentioned. And when Barack Obama, Barack-Hussein Obama got nominated, no, when Barack -- when Barack-Hussein Obama got nominated, he didn't know why he was nominated.",
+    "text":"I also recognize Israeli sovereignty over the Golan Heights, and instead of endless wars, we are forging peace all over the Middle East and you saw that. And I'm the only man that got nominated for a Nobel Peace Prize and I didn't get any press. They wouldn't cover it, right? [Audience Boos] For two of them.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Swanton, Ohio - September 21, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#152"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#147"
   },
   {
-    "date":"2020-09-20",
-    "type":"Remarks",
+    "date":"2020-09-21",
+    "type":"Speech",
     "media":"Video",
-    "place":"Washington, DC",
-    "duration":23.0,
-    "mentions":1.0,
-    "text":"I kept my promise, recognize the true capital of Israel and open the American embassy in Jerusalem. I recognized Israeli sovereignty over the Golan Heights, something they've been trying to get for 52 years. I got it done. And instead of the endless war, we're forging peace in the Middle East, you saw that last week, uh, two Nobel prize, Nobel prizes.",
-    "title":"Remarks: Donald Trump Holds a Virtual Virginia Tele-Rally - September 20, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-tele-rally-virginia-september-20-2020\/#60"
+    "place":"Swanton, OH",
+    "duration":22.0,
+    "mentions":5.0,
+    "text":"It was like right at the very beginning. He didn't do anything, he did nothing and he got nominated. It was the biggest story I've ever seen, but that's OK. In the meantime, we're President and they're not, right? We, we, no, it is true. You would think if you're nominated for the Nobel Prize you'd get like, maybe like a half a cent.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Swanton, Ohio - September 21, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-swanton-ohio-september-21-2020\/#153"
   },
   {
     "date":"2020-09-20",
@@ -1991,37 +2101,15 @@ export const rawData = [
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-dan-bongino-show-september-20-2020\/#48"
   },
   {
-    "date":"2020-09-19",
-    "type":"Speech",
+    "date":"2020-09-20",
+    "type":"Remarks",
     "media":"Video",
-    "place":"Fayetteville, NC",
-    "duration":26.0,
-    "mentions":7.0,
-    "text":"Then there was a fourth and a fifth and sixth. I said, \"First Lady, I'm a little embarrassed. I thought we'd do a little bit.\" And then I looked at the screen, said good night, and I wasn't covered. I got the Nobel Peace Prize nomination, a peace prize Nobel nomination, and they didn't cover it, and then the following day I watch a certain show that does like us and they said -- Would you believe, would you believe that they covered -- and they mentioned like five subjects that were nothing.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#102"
-  },
-  {
-    "date":"2020-09-19",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Fayetteville, NC",
-    "duration":25.0,
-    "mentions":7.0,
-    "text":"This has going to be big. This is going to be big tonight.\" We just got on this, this big Nobel Peace -- Can you imagine, you grow up in Brooklyn Queens and now you're getting the no -- First Lady, let's turn on the television. Let's turn on to that fake NBC News. And I see we have a storm. OK, First, Lady, you don't worry about it, the storm.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#98"
-  },
-  {
-    "date":"2020-09-19",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Fayetteville, NC",
-    "duration":24.0,
-    "mentions":7.0,
-    "text":"I know exactly a true story and then it's written to totally bend the truth, to make a good thing into a bad thing. Like, can you believe it in one week, they nominated me not for one but for two Nobel Prizes? No, but think of it. No, but think. And they didn't cover the story. Now, Obama got his, the first week, in a very liberal group and nobody knew what the hell he got it for and he didn't know. \"Why did you get it?\", \"I don't know.\" Remember, I don't know, I have no -- But you know you have a president.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#94"
+    "place":"Washington, DC",
+    "duration":23.0,
+    "mentions":1.0,
+    "text":"I kept my promise, recognize the true capital of Israel and open the American embassy in Jerusalem. I recognized Israeli sovereignty over the Golan Heights, something they've been trying to get for 52 years. I got it done. And instead of the endless war, we're forging peace in the Middle East, you saw that last week, uh, two Nobel prize, Nobel prizes.",
+    "title":"Remarks: Donald Trump Holds a Virtual Virginia Tele-Rally - September 20, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-tele-rally-virginia-september-20-2020\/#60"
   },
   {
     "date":"2020-09-19",
@@ -2039,17 +2127,6 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Fayetteville, NC",
-    "duration":48.0,
-    "mentions":7.0,
-    "text":"I go home, I say, \"First Lady, a great thing happened today I was honored Nobel Peace Prize. Nominated. This is a big thing, first lady.\" and then I went home two days later, I said, \"First Lady, you're not going to believe it. I was honored again Nobel Prize, that's Kosovo.\" Israel, Kosovo. I said, \"First Lady, this is great news, let's turn on the television.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#97"
-  },
-  {
-    "date":"2020-09-19",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Fayetteville, NC",
     "duration":27.0,
     "mentions":7.0,
     "text":"We have it taken care of FEMA's down there. Florida, Alabama, Georgia; we've got FEMA down there, it's being taken care of, we always take care of it. We take good care of them. Texas, Louisiana. We took good care of them two weeks ago. All right, First Lady, don't worry about it. It's a -- next story, I'm sure it's a Nobel Prize for Peace.",
@@ -2061,11 +2138,55 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Fayetteville, NC",
+    "duration":25.0,
+    "mentions":7.0,
+    "text":"This has going to be big. This is going to be big tonight.\" We just got on this, this big Nobel Peace -- Can you imagine, you grow up in Brooklyn Queens and now you're getting the no -- First Lady, let's turn on the television. Let's turn on to that fake NBC News. And I see we have a storm. OK, First, Lady, you don't worry about it, the storm.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#98"
+  },
+  {
+    "date":"2020-09-19",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Fayetteville, NC",
+    "duration":48.0,
+    "mentions":7.0,
+    "text":"I go home, I say, \"First Lady, a great thing happened today I was honored Nobel Peace Prize. Nominated. This is a big thing, first lady.\" and then I went home two days later, I said, \"First Lady, you're not going to believe it. I was honored again Nobel Prize, that's Kosovo.\" Israel, Kosovo. I said, \"First Lady, this is great news, let's turn on the television.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#97"
+  },
+  {
+    "date":"2020-09-19",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Fayetteville, NC",
+    "duration":26.0,
+    "mentions":7.0,
+    "text":"Then there was a fourth and a fifth and sixth. I said, \"First Lady, I'm a little embarrassed. I thought we'd do a little bit.\" And then I looked at the screen, said good night, and I wasn't covered. I got the Nobel Peace Prize nomination, a peace prize Nobel nomination, and they didn't cover it, and then the following day I watch a certain show that does like us and they said -- Would you believe, would you believe that they covered -- and they mentioned like five subjects that were nothing.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#102"
+  },
+  {
+    "date":"2020-09-19",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Fayetteville, NC",
     "duration":18.0,
     "mentions":7.0,
     "text":"That was 18 minutes and the Peace Prize, Nobel version, zero time for President Trump. Thank you very much, fake news media we appreciate it. And when Obama got it, here are the headlines: President Obama gets the Nobel Prize. We need an honest media, the free airwaves, they lie over the free airwaves, they use them and they lie.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#103"
+  },
+  {
+    "date":"2020-09-19",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Fayetteville, NC",
+    "duration":24.0,
+    "mentions":7.0,
+    "text":"I know exactly a true story and then it's written to totally bend the truth, to make a good thing into a bad thing. Like, can you believe it in one week, they nominated me not for one but for two Nobel Prizes? No, but think of it. No, but think. And they didn't cover the story. Now, Obama got his, the first week, in a very liberal group and nobody knew what the hell he got it for and he didn't know. \"Why did you get it?\", \"I don't know.\" Remember, I don't know, I have no -- But you know you have a president.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Fayetteville, North Carolina - September 19, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-fayetteville-north-carolina-september-19-2020\/#94"
   },
   {
     "date":"2020-09-17",
@@ -2094,17 +2215,6 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Mosinee, WI",
-    "duration":29.0,
-    "mentions":4.0,
-    "text":"It's sort of a natural thing to do. But we did a good thing. But you know what? They did a check. So I got nominated twice for the Nobel Peace Prize. That's a big deal. I don't know. I should have gotten nominated seven times because we did a lot of other things, but these are for two different deals. And not one mention it was made on the evening news, think of it.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Mosinee, Wisconsin - September 17, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-mosinee-wisconsin-september-17-2020\/#70"
-  },
-  {
-    "date":"2020-09-17",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Mosinee, WI",
     "duration":26.0,
     "mentions":4.0,
     "text":"Now, when Obama got it, it was -- Headlines, headlines: Our President just got the Nobel Peace Prize. He was just nominated. Headlines: like his first little while he got it. And to this day, and frankly, he did a lousy job, he was a lousy President. He really was. And his Vice President, I'll tell you what, his Vice President was very good for --You know who?",
@@ -2112,15 +2222,15 @@ export const rawData = [
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-mosinee-wisconsin-september-17-2020\/#71"
   },
   {
-    "date":"2020-09-15",
-    "type":"Interview",
+    "date":"2020-09-17",
+    "type":"Speech",
     "media":"Video",
-    "place":"Washington, DC",
-    "duration":17.0,
-    "mentions":2.0,
-    "text":"Israel, the UAE, and Bahrain. Everyone said it was impossible. No matter what you do with some of the fake news, doesn't make any difference. This one is great. This one's sort of interesting. And I don't say this in a braggadocios way, but I get nominated for the Nobel Peace Prize twice last week on two different deals.",
-    "title":"Interview: Donald Trump Calls In to Fox and Friends for an Interview - September 15, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-and-friends-september-15-2020\/#64"
+    "place":"Mosinee, WI",
+    "duration":29.0,
+    "mentions":4.0,
+    "text":"It's sort of a natural thing to do. But we did a good thing. But you know what? They did a check. So I got nominated twice for the Nobel Peace Prize. That's a big deal. I don't know. I should have gotten nominated seven times because we did a lot of other things, but these are for two different deals. And not one mention it was made on the evening news, think of it.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Mosinee, Wisconsin - September 17, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-mosinee-wisconsin-september-17-2020\/#70"
   },
   {
     "date":"2020-09-15",
@@ -2132,6 +2242,17 @@ export const rawData = [
     "text":"And it's really -- much of it is absolutely the enemy of the people and they see it. And nobody's said it like I say it but I say it loud and clear. It's the enemy of the people, whether it's \"The New York Times,\" \"Washington Post,\" the networks. Think of it. You get nominated for the Nobel Prize --",
     "title":"Interview: Donald Trump Calls In to Fox and Friends for an Interview - September 15, 2020",
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-and-friends-september-15-2020\/#90"
+  },
+  {
+    "date":"2020-09-15",
+    "type":"Interview",
+    "media":"Video",
+    "place":"Washington, DC",
+    "duration":17.0,
+    "mentions":2.0,
+    "text":"Israel, the UAE, and Bahrain. Everyone said it was impossible. No matter what you do with some of the fake news, doesn't make any difference. This one is great. This one's sort of interesting. And I don't say this in a braggadocios way, but I get nominated for the Nobel Peace Prize twice last week on two different deals.",
+    "title":"Interview: Donald Trump Calls In to Fox and Friends for an Interview - September 15, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-interview-fox-and-friends-september-15-2020\/#64"
   },
   {
     "date":"2020-09-14",
@@ -2149,17 +2270,6 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Henderson, NV",
-    "duration":39.0,
-    "mentions":2.0,
-    "text":"Over 75 years, they did two. We did two in a month and many other countries are coming in. The United Arab Emirates and Bahrain have both agreed to normalize relations with Israel. Nobody thought this was possible. In fact, you didn't hear it because they don't report this. You know, they just don't want to report it, but we -- they gave -- they nominated your President twice last week on two different subject for a Nobel Prize, but -- but the fake news media didn't cover it.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Henderson, Nevada - September 13, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-henderson-nevada-september-13-2020\/#121"
-  },
-  {
-    "date":"2020-09-13",
-    "type":"Speech",
-    "media":"Video",
-    "place":"Henderson, NV",
     "duration":22.0,
     "mentions":2.0,
     "text":"They said we're going to nominate Barack Hussein Obama for the Nobel Peace Award, right? And what happened? And what happened? And then Biden said what about me? They said who the hell is he, this guy? What the hell has he done? But it's true, Obama got it for no reason whatsoever. Rick, you know that? No reason whatsoever.",
@@ -2167,15 +2277,15 @@ export const rawData = [
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-henderson-nevada-september-13-2020\/#123"
   },
   {
-    "date":"2020-09-12",
+    "date":"2020-09-13",
     "type":"Speech",
     "media":"Video",
-    "place":"Minden, NV",
-    "duration":16.0,
-    "mentions":5.0,
-    "text":"And you know, if it was me that got caught, forget about it. But they got caught and somebody said, well, I know, but he was President. Oh, great. I'm President, too. And a hell of a lot better president than he is. I can tell you. You know, Obama came into office they gave him the Nobel Prize, like almost immediately, right?",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Minden, Nevada - September 12, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-minden-nevada-september-12-2020\/#48"
+    "place":"Henderson, NV",
+    "duration":39.0,
+    "mentions":2.0,
+    "text":"Over 75 years, they did two. We did two in a month and many other countries are coming in. The United Arab Emirates and Bahrain have both agreed to normalize relations with Israel. Nobody thought this was possible. In fact, you didn't hear it because they don't report this. You know, they just don't want to report it, but we -- they gave -- they nominated your President twice last week on two different subject for a Nobel Prize, but -- but the fake news media didn't cover it.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Henderson, Nevada - September 13, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-henderson-nevada-september-13-2020\/#121"
   },
   {
     "date":"2020-09-12",
@@ -2193,11 +2303,11 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Minden, NV",
-    "duration":19.0,
+    "duration":31.0,
     "mentions":5.0,
-    "text":"In fact, he didn't even know why he got it. He didn't even know. He had no idea why he got it and he was right about that because nobody else does either. They still don't know, but we've done a lot of things. So we were nominated a few days ago for a Nobel Prize, which is a big thing, Nobel Peace Prize.",
+    "text":"I got zero time on the nightly news, on the network news, zero, zero. We got zero time, think of it. The President of your country is honored by being nominated for the Nobel Peace Prize and your nightly news, ABC, which is terrible; CBS, which is terrible; and probably the worst of all owned by Concast.",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Minden, Nevada - September 12, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-minden-nevada-september-12-2020\/#49"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-minden-nevada-september-12-2020\/#51"
   },
   {
     "date":"2020-09-12",
@@ -2215,22 +2325,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Minden, NV",
-    "duration":31.0,
+    "duration":16.0,
     "mentions":5.0,
-    "text":"I got zero time on the nightly news, on the network news, zero, zero. We got zero time, think of it. The President of your country is honored by being nominated for the Nobel Peace Prize and your nightly news, ABC, which is terrible; CBS, which is terrible; and probably the worst of all owned by Concast.",
+    "text":"And you know, if it was me that got caught, forget about it. But they got caught and somebody said, well, I know, but he was President. Oh, great. I'm President, too. And a hell of a lot better president than he is. I can tell you. You know, Obama came into office they gave him the Nobel Prize, like almost immediately, right?",
     "title":"Speech: Donald Trump Holds a Campaign Rally in Minden, Nevada - September 12, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-minden-nevada-september-12-2020\/#51"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-minden-nevada-september-12-2020\/#48"
   },
   {
-    "date":"2020-09-10",
+    "date":"2020-09-12",
     "type":"Speech",
     "media":"Video",
-    "place":"Freeland, MI",
-    "duration":22.0,
-    "mentions":2.0,
-    "text":"Can you imagine? When Obama came to office, they said we're going to give him the Nobel Peace Prize. He actually said, \"What did I do? I didn't do anything.\" He didn't do anything for eight years, frankly, but he said, \"What did I do?\" They gave it to him in a matter of weeks, right, weeks. And with us, we've done so much with -- We have done so much on so many different fronts.",
-    "title":"Speech: Donald Trump Holds a Campaign Rally in Freeland, Michigan - September 10, 2020",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-freeland-michigan-september-10-2020\/#115"
+    "place":"Minden, NV",
+    "duration":19.0,
+    "mentions":5.0,
+    "text":"In fact, he didn't even know why he got it. He didn't even know. He had no idea why he got it and he was right about that because nobody else does either. They still don't know, but we've done a lot of things. So we were nominated a few days ago for a Nobel Prize, which is a big thing, Nobel Peace Prize.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Minden, Nevada - September 12, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-minden-nevada-september-12-2020\/#49"
   },
   {
     "date":"2020-09-10",
@@ -2244,37 +2354,15 @@ export const rawData = [
     "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-freeland-michigan-september-10-2020\/#114"
   },
   {
-    "date":"2020-09-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
-    "text":"Trump nominated for Nobel Peace Prize following Israel-UAE accord https:\/\/t.co\/hYElcJX9j6 via @nypost",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303679528926142465.jpg"
-  },
-  {
-    "date":"2020-09-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
-    "text":"RT @LouDobbs: Congratulations Mr President! Trump nominated for Nobel Peace Prize by Norwegian official, citing Israel-UAE peace deal #MAG\u2026",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303682911640662016.jpg"
-  },
-  {
-    "date":"2020-09-09",
-    "type":"Social Media",
-    "media":"Social Media",
-    "place":"Social Media",
-    "duration":0.0,
-    "mentions":0.0,
-    "text":"RT @trish_regan: A Nobel Peace Prize for Trump: Norwegian MP Nominates POTUS \"The people who have received the Peace Prize in recent years\u2026",
-    "title":"Social Media",
-    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303683747997454337.jpg"
+    "date":"2020-09-10",
+    "type":"Speech",
+    "media":"Video",
+    "place":"Freeland, MI",
+    "duration":22.0,
+    "mentions":2.0,
+    "text":"Can you imagine? When Obama came to office, they said we're going to give him the Nobel Peace Prize. He actually said, \"What did I do? I didn't do anything.\" He didn't do anything for eight years, frankly, but he said, \"What did I do?\" They gave it to him in a matter of weeks, right, weeks. And with us, we've done so much with -- We have done so much on so many different fronts.",
+    "title":"Speech: Donald Trump Holds a Campaign Rally in Freeland, Michigan - September 10, 2020",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-campaign-rally-freeland-michigan-september-10-2020\/#115"
   },
   {
     "date":"2020-09-09",
@@ -2327,6 +2415,17 @@ export const rawData = [
     "place":"Social Media",
     "duration":0.0,
     "mentions":0.0,
+    "text":"RT @LouDobbs: Congratulations Mr President! Trump nominated for Nobel Peace Prize by Norwegian official, citing Israel-UAE peace deal #MAG\u2026",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303682911640662016.jpg"
+  },
+  {
+    "date":"2020-09-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
     "text":"RT @_StephanieMyers: #BREAKING President Trump is nominated for the Nobel Peace Prize for helping broker the peace agreement between Israe\u2026",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303680194511884289.jpg"
@@ -2341,6 +2440,28 @@ export const rawData = [
     "text":"RT @chiIIum: President Donald Trump has been nominated for the 2021 Nobel Peace Prize. He was nominated by Christian Tybring-Gjedde, a mem\u2026",
     "title":"Social Media",
     "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303679949455462400.jpg"
+  },
+  {
+    "date":"2020-09-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"RT @trish_regan: A Nobel Peace Prize for Trump: Norwegian MP Nominates POTUS \"The people who have received the Peace Prize in recent years\u2026",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303683747997454337.jpg"
+  },
+  {
+    "date":"2020-09-09",
+    "type":"Social Media",
+    "media":"Social Media",
+    "place":"Social Media",
+    "duration":0.0,
+    "mentions":0.0,
+    "text":"Trump nominated for Nobel Peace Prize following Israel-UAE accord https:\/\/t.co\/hYElcJX9j6 via @nypost",
+    "title":"Social Media",
+    "url":"https:\/\/media-cdn.factba.se\/realdonaldtrump-twitter\/1303679528926142465.jpg"
   },
   {
     "date":"2020-09-09",
@@ -2435,11 +2556,11 @@ export const rawData = [
     "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":32.0,
+    "duration":21.0,
     "mentions":3.0,
-    "text":"No rockets. No nuclear testing. We've learned a lot. But much more importantly than all of it -- much more important -- much, much more important that that is we have a great relationship. I have a very good relationship with Kim Jong Un. And I've done a job. In fact, I think I can say this: Prime Minister Abe of Japan gave me the most beautiful copy of a letter that he sent to the people who give out a thing called the Nobel Prize.",
+    "text":"He said, \"I have nominated you...\" or \"Respectfully, on behalf of Japan, I am asking them to give you the Nobel Peace Prize.\" I said, \"Thank you.\" Many other people feel that way too. I'll probably never get it, but that's okay. They gave it to Obama. He didn't even know what he got it for. He was there for about 15 seconds and he got the Nobel Prize.",
     "title":"Remarks: Donald Trump Announces Border National Emergency at The White House - February 15, 2019",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-border-wall-emergency-february-15-2019\/#198"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-border-wall-emergency-february-15-2019\/#199"
   },
   {
     "date":"2019-02-15",
@@ -2457,11 +2578,11 @@ export const rawData = [
     "type":"Remarks",
     "media":"Video",
     "place":"Washington, DC",
-    "duration":21.0,
+    "duration":32.0,
     "mentions":3.0,
-    "text":"He said, \"I have nominated you...\" or \"Respectfully, on behalf of Japan, I am asking them to give you the Nobel Peace Prize.\" I said, \"Thank you.\" Many other people feel that way too. I'll probably never get it, but that's okay. They gave it to Obama. He didn't even know what he got it for. He was there for about 15 seconds and he got the Nobel Prize.",
+    "text":"No rockets. No nuclear testing. We've learned a lot. But much more importantly than all of it -- much more important -- much, much more important that that is we have a great relationship. I have a very good relationship with Kim Jong Un. And I've done a job. In fact, I think I can say this: Prime Minister Abe of Japan gave me the most beautiful copy of a letter that he sent to the people who give out a thing called the Nobel Prize.",
     "title":"Remarks: Donald Trump Announces Border National Emergency at The White House - February 15, 2019",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-border-wall-emergency-february-15-2019\/#199"
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-remarks-border-wall-emergency-february-15-2019\/#198"
   },
   {
     "date":"2018-10-27",
@@ -2589,22 +2710,22 @@ export const rawData = [
     "type":"Speech",
     "media":"Video",
     "place":"Boca Raton, FL",
-    "duration":39.0,
+    "duration":23.0,
     "mentions":1.0,
-    "text":"He got the Nobel Peace Prize. OK? Think of it. He got the Nobel Peace Prize. So I mean, just think about it. Just like -- you know, Al Gore was a big step above what. Our country has so many bad issues, three wars, an economy that's absolutely terrible, rampant inflation that our leaders refuse to acknowledge, an infrastructure that's crumbling, and many, many more problems in places like China, India, Saudi Arabia, and many others they are building, as I said, airports, bridges.",
-    "title":"Speech: Donald Trump Attends a Tea Party Rally in Boca Raton, FL - April 16, 2011",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-tea-party-boca-raton-florida-april-16-2011\/#92"
+    "text":"Why is it that his grandmother said he was born in Kenya, and then 51 seconds later, with all those handlers in the room, it was like, what I mean. Why how did this all happen? How did this happen? So I ask another question. He got the Nobel Peace Prize. I can't think of it. He got the Nobel Peace Prize.",
+    "title":"Speech: Donald Trump Delivers a Speech at a Tea Party Rally in Boca Raton, FL - April 16, 2011",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-boca-raton-fl-april-16-2011\/#105"
   },
   {
     "date":"2011-04-16",
     "type":"Speech",
     "media":"Video",
     "place":"Boca Raton, FL",
-    "duration":23.0,
+    "duration":39.0,
     "mentions":1.0,
-    "text":"Why is it that his grandmother said he was born in Kenya, and then 51 seconds later, with all those handlers in the room, it was like, what I mean. Why how did this all happen? How did this happen? So I ask another question. He got the Nobel Peace Prize. I can't think of it. He got the Nobel Peace Prize.",
-    "title":"Speech: Donald Trump Delivers a Speech at a Tea Party Rally in Boca Raton, FL - April 16, 2011",
-    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-boca-raton-fl-april-16-2011\/#105"
+    "text":"He got the Nobel Peace Prize. OK? Think of it. He got the Nobel Peace Prize. So I mean, just think about it. Just like -- you know, Al Gore was a big step above what. Our country has so many bad issues, three wars, an economy that's absolutely terrible, rampant inflation that our leaders refuse to acknowledge, an infrastructure that's crumbling, and many, many more problems in places like China, India, Saudi Arabia, and many others they are building, as I said, airports, bridges.",
+    "title":"Speech: Donald Trump Attends a Tea Party Rally in Boca Raton, FL - April 16, 2011",
+    "url":"https:\/\/rollcall.com\/factbase\/trump\/transcript\/donald-trump-speech-tea-party-boca-raton-florida-april-16-2011\/#92"
   },
   {
     "date":"2011-04-01",

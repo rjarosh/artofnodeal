@@ -249,5 +249,6 @@ const events = [
   { date: "2026-11-20", source: "White House reception", quote: "We're knocking the hell out of them in Iran, and we're being nice...We're being patient. We're being very patient." },
   { date: "2026-11-26", source: "Thanksgiving servicemembers call", quote: "I'll tell you what, I'm working on a little project. It's called Iran." },
   { date: "2026-11-26", source: "Thanksgiving servicemembers call", quote: "I think [Russia and China] wanna see the Iran - both of them wanna see the Iran deal and, and I think they're helping me in that regard." },
+  { date: "2026-12-01", source: "Oval Office presser with Azerbaijan", quote: "We're not looking, really, for an agreement. We don't think we need an agreement any longer...We're not looking for an agreement in any way, shape or form." },
 
 ];
