@@ -250,5 +250,10 @@ const events = [
   { date: "2026-11-26", source: "Thanksgiving servicemembers call", quote: "I'll tell you what, I'm working on a little project. It's called Iran." },
   { date: "2026-11-26", source: "Thanksgiving servicemembers call", quote: "I think [Russia and China] wanna see the Iran - both of them wanna see the Iran deal and, and I think they're helping me in that regard." },
   { date: "2026-12-01", source: "Oval Office presser with Azerbaijan", quote: "We're not looking, really, for an agreement. We don't think we need an agreement any longer...We're not looking for an agreement in any way, shape or form." },
+  { date: "2026-12-03", source: "Truth Social", quote: "We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly." },
+  { date: "2026-12-04", source: "Reagan National Defense Forum address", quote: "It's a question. We can go in very quickly very soon. We can wait a little while. We can finish them off whenever we want, but we're waiting for them." },
+  { date: "2026-12-04", source: "Fox News (Bill Hemmer) interview", quote: "They're really in deep trouble...They're right now asking us for all sorts of favors...They wanna make a deal, but we have to have a deal that's gonna last...Otherwise, we'll hit them again." },
+  { date: "2026-12-05", source: "Kennedy Center presser", quote: "I don't even think too much in terms of Iran, other than -- and we don't need to deal with Iran anymore." },
+  { date: "2026-12-10", source: "Truth Social", quote: "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit." },
 
 ];
