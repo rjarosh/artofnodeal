@@ -254,6 +254,10 @@ const events = [
   { date: "2026-12-04", source: "Reagan National Defense Forum address", quote: "And we've defeated Iran economically and militarily, and essentially totally...We can finish them off whenever we want, but we're waiting for them." },
   { date: "2026-12-04", source: "Fox News (Bill Hemmer) interview", quote: "They're really in deep trouble...They're right now asking us for all sorts of favors...They wanna make a deal, but we have to have a deal that's gonna last...Otherwise, we'll hit them again." },
   { date: "2026-12-05", source: "Kennedy Center presser", quote: "I don't even think too much in terms of Iran, other than -- and we don't need to deal with Iran anymore." },
+  { date: "2026-12-09", source: "White House Chanukah reception", quote: "We did sites that nobody thought were accessible, and they were -- they're gone. And we perhaps have another one to do, Pickax. Pickax Mountain. Pickax Mountain." },
   { date: "2026-12-10", source: "Truth Social", quote: "We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit." },
+  { date: "2026-12-13", source: "G20 Summit press gaggle", quote: "So, we're winning the war big. We're going for the win in 30 -- it'll happen very soon...I mean, we've already won, in my opinion." },
+  { date: "2026-12-13", source: "G20 Summit press gaggle", quote: "You know, we have to finish the war in Iran, which will take place." },
+  { date: "2026-12-14", source: "First Plenary Session of the G20 Summit", quote: "We're doing very well with respect to Iran...We've settled so many deals...would like to get Iran done." },
 
 ];
