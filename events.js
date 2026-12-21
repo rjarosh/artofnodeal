@@ -259,5 +259,7 @@ const events = [
   { date: "2026-12-13", source: "G20 Summit press gaggle", quote: "So, we're winning the war big. We're going for the win in 30 -- it'll happen very soon...I mean, we've already won, in my opinion." },
   { date: "2026-12-13", source: "G20 Summit press gaggle", quote: "You know, we have to finish the war in Iran, which will take place." },
   { date: "2026-12-14", source: "First Plenary Session of the G20 Summit", quote: "We're doing very well with respect to Iran...We've settled so many deals...would like to get Iran done." },
+  { date: "2026-12-15", source: "Presser at G20 Summit", quote: "And in Iran we essentially won the war." },
+  { date: "2026-12-17", source: "Maria Bartiromo Interview", quote: "Their Navy's gone, their air force is gone, it's all gone and we are doing very well...we're winning with Iran." },
 
 ];
