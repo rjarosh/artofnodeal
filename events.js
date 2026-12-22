@@ -260,6 +260,9 @@ const events = [
   { date: "2026-12-13", source: "G20 Summit press gaggle", quote: "You know, we have to finish the war in Iran, which will take place." },
   { date: "2026-12-14", source: "First Plenary Session of the G20 Summit", quote: "We're doing very well with respect to Iran...We've settled so many deals...would like to get Iran done." },
   { date: "2026-12-15", source: "Presser at G20 Summit", quote: "And in Iran we essentially won the war." },
-  { date: "2026-12-17", source: "Maria Bartiromo Interview", quote: "Their Navy's gone, their air force is gone, it's all gone and we are doing very well...we're winning with Iran." },
+  { date: "2026-12-17", source: "Maria Bartiromo Interview", quote: "Their Navy's gone, their air force is gone, it's all gone and we are doing very well...but we're winning with Iran." },
+  { date: "2026-12-18", source: "Bilateral with S. Korean President Myung", quote: "We need a defense bill that allows us to finish the job with - as you know, with Iran." },
+  { date: "2026-12-21", source: "Truth Social", quote: "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill." },
+  { date: "2026-12-21", source: "Truth Social", quote: "We’re about to win the war with Iran, and the Democrats want to stop all military funding." },
 
 ];
