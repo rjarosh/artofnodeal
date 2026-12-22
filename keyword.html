@@ -758,22 +758,28 @@ customInput.addEventListener("keydown", function (event) {
 });
 
 
-    function getKeywords() {
-      const keywords = keywordBoxes
-        .filter(box => box.checked)
-        .map(box => box.value);
+function getKeywords() {
+  const keywords = keywordBoxes
+    .filter(box => box.checked)
+    .map(box => box.value);
 
-      if (customBox.checked && customInput.value.trim()) {
-        keywords.push(customInput.value.trim());
-      }
+  if (customBox.checked) {
+    const customKeywords = customInput.value
+      .split(",")
+      .map(keyword => keyword.trim())
+      .filter(Boolean);
 
-      // Remove case-insensitive duplicates
-      return [
-        ...new Map(
-          keywords.map(keyword => [keyword.toLowerCase(), keyword])
-        ).values()
-      ];
-    }
+    keywords.push(...customKeywords);
+  }
+
+  // Remove case-insensitive duplicates
+  return [
+    ...new Map(
+      keywords.map(keyword => [keyword.toLowerCase(), keyword])
+    ).values()
+  ];
+}
+
 
     /* ---------- Timeline rendering ---------- */
 
