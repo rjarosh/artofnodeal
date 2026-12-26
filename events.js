@@ -264,5 +264,10 @@ const events = [
   { date: "2026-12-18", source: "Bilateral with S. Korean President Myung", quote: "We need a defense bill that allows us to finish the job with - as you know, with Iran." },
   { date: "2026-12-21", source: "Truth Social", quote: "Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill." },
   { date: "2026-12-21", source: "Truth Social", quote: "We’re about to win the war with Iran, and the Democrats want to stop all military funding." },
+  { date: "2026-12-22", source: "Truth Social", quote: "I won, in Venezuela and Iran (which is fighting for its survival without us fighting at all — We’re just there, “hanging around,” as we’ve been for 90% of this so-called Conflict." },
+  { date: "2026-12-22", source: "Truth Social", quote: "I got Greenland, got Venezuela, and am very close to closing out Iran." },
+  { date: "2026-12-22", source: "Israel (Eisenkot) bilateral", quote: "Well, I think we're going to make a decision. If they don't, you know, virtually surrender...they're in a position now where they have no money, they have no anything." },
+  { date: "2026-12-24", source: "Santa NORAD Calls at Mar-a-Lago", quote: "Terrible thing to say at Christmastime, but if they don't behave, they won't be around very long." },
+  { date: "2026-12-21", source: "Truth Social", quote: "I won, in Venezuela and Iran (which is fighting for its survival without us fighting at all — We’re just there, “hanging around,” as we’ve been for 90% of this so-called Conflict." },
 
 ];
